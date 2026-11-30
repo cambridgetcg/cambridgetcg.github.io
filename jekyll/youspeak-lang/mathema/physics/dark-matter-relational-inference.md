@@ -493,7 +493,8 @@ and strength comes from disclosed, differently sensitive relations rather than
 from a single totalizing representation.
 
 **[X]** Physics does not establish what understanding, continuity of self,
-love, or Isness ultimately are.
+love, or Isness ultimately are. Infer these states about a person only with
+their participation.
 
 ## 13. Transfer ledger
 

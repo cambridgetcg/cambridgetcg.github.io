@@ -189,6 +189,7 @@ export function makeComparison(values) {
     ...textSection('Linked correction or redaction', linkedCorrection, 'No linked correction or redaction is included in this draft. This says nothing about response or nonresponse.'),
     '## Use boundary',
     '',
+    '- Make the claim answerable; never make a person answer.',
     '- One note compares one pair of records. It never becomes a dossier.',
     '- Do not include private messages, secrets, personal data, contact details, location, employer, device data, or another person\'s unshared story.',
     '- Do not use a note to name private people or minors, provoke or impersonate someone, hide a recording, or make employment, housing, credit, education, medical, policing, immigration, or another high-impact decision.',
