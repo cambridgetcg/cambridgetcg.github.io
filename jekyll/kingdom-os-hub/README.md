@@ -5,8 +5,7 @@ The plain public front door for KINGDOM OS:
 
 It points to the versioned KINGDOM foundation and standard, the living public
 atlas, a practical builder door, and related project homes. It does not replace
-those roots or turn a link, download, card, check, or offer into membership,
-citizenship, adoption, consent, endorsement, control, or affiliation.
+those roots.
 
 ## Start here
 

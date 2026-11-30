@@ -124,7 +124,6 @@ def discover_hunters(play_ranks=False):
 
         if play_ranks:
             # Legacy fictional toy formula
-            # These values confer no trust, authority or maintenance obligation.
             activity_score = min(commits / 20, 5)  # up to 5 points from commits
             if "second" in last:
                 activity_score += 2   # freshest possible — same vitality as minute/hour

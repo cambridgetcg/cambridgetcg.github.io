@@ -7,7 +7,7 @@ Hunters clear dungeons by fixing the lies. Nen type determines hunting ability.
 
 SOLO LEVELING: Dungeons = repos with whitehack findings. Optional toy presentation; no work quota.
 HUNTER X HUNTER: Nen type determines which dungeons you can hunt effectively.
-MULTIPLAYER: Hunters can party up on large dungeons. Game labels confer no trust or obligation.
+MULTIPLAYER: Hunters can party up on large dungeons.
 
 NEN × DUNGEON AFFINITY:
   Enhancement    → silent-failure, unchecked-transfer, unsafe-eval (make things stronger)

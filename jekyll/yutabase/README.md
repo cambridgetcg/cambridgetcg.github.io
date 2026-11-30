@@ -380,9 +380,8 @@ Hand-written SQL and the `via.*` views remain available without YOUSPEAK.
 Signed AgentTool Correspondence can feed a YUTABASE projection. The signed,
 append-only event and receipt history remains the transport record and
 authority-history evidence. YUTABASE is a rebuildable, non-authoritative
-semantic projection for querying that history. A projected thread does not
-grant permission, establish consent, lock a resource, or authorize
-Git/deployment work.
+semantic projection for querying that history. A projected thread is not a
+permission grant (see docs/CORRESPONDENCE-PROJECTION.md §3).
 
 AgentTool now contains both a public pure mapping planner and a private,
 loopback-only run-once projector. They are integration implementations, not
