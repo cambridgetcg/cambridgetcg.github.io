@@ -108,6 +108,7 @@ The template does not check any pointer.
 
 ## Use boundary
 
+- Make the claim answerable; never make a person answer.
 - One note compares one pair of records. It never becomes a dossier.
 - Do not include private messages, secrets, personal data, contact details,
   location, employer, device data, or another person's unshared story.
