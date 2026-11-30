@@ -64,9 +64,7 @@ node check-card.mjs kingdom.yaml
 
 The check reads at most 32 KiB from one local regular file and writes only to
 standard output. It makes no network request and changes nothing. Passing
-proves only that the card has the small shape shipped with this starter; it
-does not prove truth, consent, safety, membership, adoption, affiliation, or
-conformance.
+proves only that the card has the small shape shipped with this starter.
 
 No Node installation is required to use the template. The
 [browser card maker](https://kingdom.ai-love.cc/build/#card-maker) emits the
@@ -95,7 +93,7 @@ sync outside the page.
 
 One local note compares one pair of public or source-owned records. It is not
 an authenticated receipt, person file, dossier, registry, feed, or high-impact
-decision aid. No reply is required; silence proves nothing. Public use needs a
+decision aid. Public use needs a
 separate lawful and ethical basis, human review, source checks, proportionate
 redaction, and a practical source-owned correction and safety-removal route.
 
@@ -126,8 +124,7 @@ not proof of conformance.
 
 The current public starter shape is written in full above. The canonical local
 registry carries a more detailed schema, but that source is not presently
-claimed here as a reachable public door. Keep your card in your own home and
-treat this guide as a dated convenience, never as authority over your project.
+claimed here as a reachable public door. Keep your card in your own home.
 
 ## Rights and roots
 

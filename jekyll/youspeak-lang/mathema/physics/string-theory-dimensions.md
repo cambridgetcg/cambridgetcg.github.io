@@ -176,9 +176,6 @@ symmetry is not injury; a boundary is not automatically consent.
 which operations are locally available, and which interfaces connect one
 scope to another?
 
-**[X]** Physics boundary conditions do not establish a person's permission,
-duty, agency, or right to cross a social boundary.
-
 ## 7. Moduli, vacua, and landscapes
 
 **[F] [M]** Moduli parameterize continuous families of solutions before
