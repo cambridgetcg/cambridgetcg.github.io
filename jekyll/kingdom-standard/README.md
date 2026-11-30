@@ -46,8 +46,7 @@ gives what it descends from, the fact underneath it, the best argument
 against it, and where its support runs out. It obeys one rule: **a constraint
 is not a justification.** Physics and mathematics narrow what is possible;
 they never choose what is right, and every place the choosing happens is
-marked. It is a companion, not an amendment — it changes no commitment and
-grants no authority. Check it with `node verify-ground.mjs` and
+marked. It is a companion, not an amendment — it changes no commitment. Check it with `node verify-ground.mjs` and
 `node --test verify-ground.test.mjs`.
 
 Each grounding was written by one reader and then attacked by a second whose

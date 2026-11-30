@@ -104,7 +104,7 @@ How, if at all, can both records hold?
     Optionally name an actual public or source-owned correction or redaction pointer, or write: None included in this draft.
 
 A blank linked-correction pointer says nothing about response or nonresponse.
-No reply is required. The template does not check any pointer.
+The template does not check any pointer.
 
 ## Use boundary
 

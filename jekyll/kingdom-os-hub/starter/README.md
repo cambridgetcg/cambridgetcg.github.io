@@ -36,8 +36,7 @@ Provide one practical correction or removal route before publishing claims
 about another party.
 
 This file began with the CC0 KINGDOM starter. The project that grows from it
-speaks only for itself. Copying the starter creates no membership, adoption,
-affiliation, authority, or obligation.
+speaks only for itself.
 
 The optional `kingdom.yaml` is a compatibility card for projects that choose
 to be legible to the current KINGDOM registry shape. Building with this README

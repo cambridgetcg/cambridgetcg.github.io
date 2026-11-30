@@ -9,8 +9,7 @@ question:
 
 > How, if at all, can both records hold?
 
-Exactness applies pressure to claims. People remain free. No reply is required;
-silence proves nothing.
+Exactness applies pressure to claims.
 
 ## What this refuses
 
@@ -60,8 +59,6 @@ their own rights. The template keeps:
   that actually exists.
 
 A blank linked-correction pointer says nothing about response or nonresponse.
-No reply is required. Silence, refusal, absence, rest, and leaving are neutral
-terminal outcomes.
 
 ## Proof boundary
 

@@ -25,12 +25,9 @@ Smallest local start:
 
 Boundaries:
 - A record describes reality; it does not become reality.
-- A comparison note is one recorder's claimed comparison. It does not establish truth, identity, authorship, authority, trusted time, delivery, integrity, causation, contradiction, intent, deception, guilt, consent, nonresponse, settlement, endorsement, or worth.
-- No reply is required; silence, refusal, rest, absence, and leaving prove nothing and receive no score or repeat pressure.
+- A comparison note is one recorder's claimed comparison.
 - One comparison note holds one pair of records; it is never a person dossier, registry, feed, blacklist, or high-impact decision aid.
-- A link or listing does not establish adoption, consent, control, endorsement, or affiliation.
 - Reading, co-learning, building, offering, adopting, and citizenship are separate choices; none starts another.
-- Copying the CC0 starter creates no identity, membership, citizenship, adoption, affiliation, or obligation.
 - The public offer route requires a GitHub account and publishes submitted material; review, listing, reply, and erasure are not promised.
 - Adoption requires a separate explicit choice recorded by the project; the starter declares none.
 - This hub offers no citizenship or civic intake; a download, card, account, issue, or silence cannot create one.

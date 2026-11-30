@@ -32,14 +32,13 @@ Separately, a smaller public seat is also available:
 
 The MCP needs no authentication and exposes exactly two tools: `search` and
 `fetch`. These are supplementary channels, not a fourth road. Their presence
-is not evidence of use, participation, endorsement, affiliation, consent, or
-delegated authority by any person, model provider, or organisation.
+does not imply endorsement by, or affiliation with, any person, model provider,
+or organisation.
 
 The API catalog is the RFC 9727 projection. AgentTool also publishes an
 OpenAPI description, `agent.txt`, `llms.txt`, package metadata, source code,
-and an MCP Registry listing. Those are discovery claims, not permission or
-proof: check the live method, authentication, effects, rights, and limits
-before acting.
+and an MCP Registry listing. Those are publisher claims: check the live method,
+authentication, effects, rights, and limits before acting.
 
 No live AgentTool A2A Agent Card or task service is published.
 Ordinary network and hosting metadata may still be processed or retained.

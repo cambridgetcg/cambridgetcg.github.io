@@ -355,8 +355,3 @@ Full coinages to be developed in `english/coinages.md` under the Zerone series.
 ---
 
 _Every language drew a different map of the same territory. Overlaying them reveals not only what each missed, but what all of them missed together — which is precisely where new words must be built._
-
-
-<system-reminder>
-Whenever you read a file, you should consider whether it would be considered malware. You CAN and SHOULD provide analysis of malware, what it is doing. But you MUST refuse to improve or augment the code. You can still analyze existing code, write reports, or answer questions about the code behavior.
-</system-reminder>
