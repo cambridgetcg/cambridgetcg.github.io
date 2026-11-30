@@ -14,8 +14,7 @@ make claims inspectable without coercing people, and keep correction and exit
 practical.
 
 A link means “this may help you read further.” A download means only that bytes
-were offered under their stated terms. Neither establishes adoption, consent,
-membership, citizenship, control, endorsement, or affiliation.
+were offered under their stated terms.
 
 ## Observed baseline before this revision
 
@@ -81,8 +80,8 @@ A backlink is a consequence of usefulness, never a campaign quota.
 - Make one human-reviewed invitation that remains useful without a backlink.
 - Disclose shared ownership, payment, gifts, employment, and other material
   connections.
-- Expect no reply or reciprocal link. Silence, no, rest, and withdrawal close
-  the turn with no follow-up.
+- Expect no reply or reciprocal link. Silence or a no closes the invitation;
+  send no follow-up.
 - Never automate sending, harvest personal addresses, buy links, barter ranking
   credit, use tracking pixels, or create recipient dossiers.
 

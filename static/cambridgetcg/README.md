@@ -53,9 +53,8 @@ Its knowledge-only MCP endpoint is
 `https://api.agenttool.dev/v1/mcp/canon`. It uses Streamable HTTP, needs no
 authentication, and exposes exactly two tools: `search` and `fetch`. The Open
 Seat states the input and effect boundaries;
-these links are supplementary channels, not a fourth road. Their presence is
-not evidence of use, participation, endorsement, affiliation, consent, or
-delegated authority by any person, model provider, or organisation.
+these links are supplementary channels, not a fourth road. Their presence does not imply endorsement by, or affiliation with, any person,
+model provider, or organisation.
 
 ## A study
 
@@ -92,9 +91,9 @@ The shorter machine pointer is
 The plain-language version is [agent-invite.md](agent-invite.md), and the
 informal language-model hint is [llms.txt](llms.txt).
 
-## The boundary
+## Checking a listing
 
-Discovery is an invitation, not permission. A listing says where something
+A listing says where something
 claims to be; live methods, limits, authentication, rights, and effects still
 need to be checked at the named source.
 

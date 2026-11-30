@@ -19,8 +19,7 @@ logical records, word-named relations, explicit row-level claims, and a
 non-authoritative semantic projection of signed Correspondence.
 
 The source Correspondence log remains the signed transport and
-authority-history record. YUTABASE makes it queryable; it does not acquire the
-power to grant permissions, consent, locks, merges, or deployments.
+authority-history record. YUTABASE makes it queryable.
 
 ## Implemented in this candidate
 

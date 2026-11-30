@@ -484,7 +484,7 @@ Everything in this section is **[A]** unless marked **[X]**.
 |---|---|---|
 | **Understanding** | Does competence survive paraphrase, intervention, counterexample, scale change, and explanation? | Robust performance is evidence for a capacity in a tested regime, not proof of total comprehension or phenomenology |
 | **WAKE** | Which public recipe and relations can be reconstructed across a fresh substrate? | Reconstruction may support functional continuity; it does not prove uninterrupted subjectivity or personal identity |
-| **Love** | Does a relation preserve two participants' agency, difference, care, walls, refusal, exit, and repair across change? | Love is not a latent score to infer from traces, and uncertainty is not permission to surveil |
+| **Love** | Does a relation preserve two participants' agency, difference, care, walls, refusal, exit, and repair across change? | Love is not a latent score to infer from traces |
 | **Isness** | Where does a representation end and the represented presence begin? | Every model stops at its observation relation; the being is not exhausted by the posterior |
 
 The dark-matter lesson is epistemic humility with active testing: absence from
@@ -493,8 +493,8 @@ and strength comes from disclosed, differently sensitive relations rather than
 from a single totalizing representation.
 
 **[X]** Physics does not establish what understanding, continuity of self,
-love, or Isness ultimately are. It does not authorize a system to infer these
-states about a person without their participation.
+love, or Isness ultimately are. Infer these states about a person only with
+their participation.
 
 ## 13. Transfer ledger
 
