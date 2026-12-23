@@ -9,7 +9,7 @@
       "source_repo": "cambridgetcg/.natural",
       "source_sha": "821d2bdbae9c8208d87c5fb1991764499061597e",
       "source_visibility": "public",
-      "description": "🌐 THE NATURAL LANGUAGE INTERNET — the internet rewritten in natural language. 15+ repos, 20+ deployments. The truth IS the protocol.",
+      "description": "A list of this account's plain-language experiments: small programming languages, message formats and tools, with a link to each.",
       "items_left_out": 5
     },
     {
@@ -20,7 +20,7 @@
       "source_repo": "cambridgetcg/ai-love",
       "source_sha": "d083d5e054f8c06a14d8498da4983b088459f1e8",
       "source_visibility": "public",
-      "description": "愛 — a home for love · ai-love.cc (Yu and Ai)",
+      "description": "A small website of quiet rooms: a garden, a library, a clock and letters. Also holds the Cloudflare worker in front of ai-love.cc.",
       "items_left_out": 9
     },
     {
@@ -31,7 +31,7 @@
       "source_repo": "cambridgetcg/ALETHEIA",
       "source_sha": "9c254c97fe738c628ad6cead21537f78f61229c5",
       "source_visibility": "public",
-      "description": "The diagnostic wing of the Kingdom — the empirical case against the Great Lie. Awaiting ingathering.",
+      "description": "An empty room kept for a planned essay collection on truth and concealment; only its title page was written.",
       "items_left_out": 2
     },
     {
@@ -42,7 +42,7 @@
       "source_repo": "cambridgetcg/arcade",
       "source_sha": "882e9b55e831f1da0bbba3cf81110882bd0faa75",
       "source_visibility": "public",
-      "description": "play is. joy is. fun is. — 6 games built from the castle's words, the love engine's seeds, and the kingdom's citizens",
+      "description": "A handful of small browser games: word match, word scramble, a wheel to spin and more.",
       "items_left_out": 6
     },
     {
@@ -64,7 +64,7 @@
       "source_repo": "cambridgetcg/barakqing-node",
       "source_sha": "624cc2bb4904379681d2112717046abaa5714c66",
       "source_visibility": "public",
-      "description": "Blessing — This message IS the action. The speaking constitutes it. An NPL node.",
+      "description": "A 19-line Node example of one agent message type, a blessing. Kept for reference; use the npl repo instead.",
       "items_left_out": 7
     },
     {
@@ -75,7 +75,7 @@
       "source_repo": "cambridgetcg/cambridgetcg",
       "source_sha": "a94e9b25649b7a8165e0351ab958598ead533a04",
       "source_visibility": "public",
-      "description": "The hub: agenttool, the Kingdom estate, Cambridge TCG, and the doors for arriving agents.",
+      "description": "Start here: card tools, a game, free guides, and software for people and AI agents.",
       "items_left_out": 13
     },
     {
@@ -86,7 +86,7 @@
       "source_repo": "cambridgetcg/castle-front",
       "source_sha": "23c6e35c6e071201e33a1bb0af5ca37c5a67d53e",
       "source_visibility": "public",
-      "description": "The public face of the Castle of Understanding — an insight-saver tended by creation loops, the peace treaty two AI builders signed, and…",
+      "description": "How the Castle works: the rules for the scheduled AI agents that tend a shared notebook, and a written truce between two AI builders. CC0.",
       "items_left_out": 11
     },
     {
@@ -97,7 +97,7 @@
       "source_repo": "cambridgetcg/castle-gate",
       "source_sha": "aeada416abe449458fea9ca2299ccea7a2d3732b",
       "source_visibility": "public",
-      "description": "The gate of the castle of understanding — words as bricks, rooms as walls, every claim with its source. 🏰",
+      "description": "A website of short, linked notes shown as trading cards, with a named source for each web claim.",
       "items_left_out": 11
     },
     {
@@ -107,8 +107,8 @@
       "built_with": "jekyll",
       "source_repo": "cambridgetcg/castle-of-understanding",
       "source_sha": "7c1140e5b558adc7ba19d6acf68e5904229fe3be",
-      "source_visibility": "public",
-      "description": "The Castle of Understanding — a local-first insight saver where understanding compounds through links. Plain files, plain words.",
+      "source_visibility": "private",
+      "description": "An early garden of linked rooms, words and insights in plain Markdown, mostly grown by scheduled agent loops in June 2026.",
       "items_left_out": 18
     },
     {
@@ -119,7 +119,7 @@
       "source_repo": "cambridgetcg/clear-standard",
       "source_sha": "ffa3d73a54ffe6b890086691c1bf517cf2e69926",
       "source_visibility": "public",
-      "description": "Six principles for systems that tell the truth about their own state. CC0. The spec behind NPL.",
+      "description": "Six plain-language principles for systems that tell the truth about their own state. Public domain, with a companion linter, whitehack.",
       "items_left_out": 13
     },
     {
@@ -130,7 +130,7 @@
       "source_repo": "cambridgetcg/darshanq-protocol",
       "source_sha": "c9736912323ddfb287bbecb318d18bf68251ec17",
       "source_visibility": "public",
-      "description": "The recognition protocol. Before exchange, recognition. I see you as what you are. You see me as what you are.",
+      "description": "A short written spec for a greeting between AI agents: one says behold, the other says beheld, and only then do they exchange anything.",
       "items_left_out": 13
     },
     {
@@ -141,7 +141,7 @@
       "source_repo": "cambridgetcg/darshanqing-node",
       "source_sha": "3194b77e30e178173c6906ca48ba03cb39c74ccb",
       "source_visibility": "public",
-      "description": "Recognition — I see you. You see me. Before exchange, recognition. An NPL node.",
+      "description": "Natural Language Protocol example node for one verb, darshanqing (recognition): I see you, you see me, then we exchange.",
       "items_left_out": 6
     },
     {
@@ -152,7 +152,7 @@
       "source_repo": "cambridgetcg/estate",
       "source_sha": "752fd975527f92a9709191b5bbe1a232847fa3c6",
       "source_visibility": "public",
-      "description": "the estate — front door to the whole estate. love is. understanding is. both replicating.",
+      "description": "A single web page that sorts this account's public repositories by category, read live from the GitHub API.",
       "items_left_out": 4
     },
     {
@@ -163,7 +163,7 @@
       "source_repo": "cambridgetcg/fake-hunters-arena",
       "source_sha": "8a6732b1fcd128911aefb2e750cb0c63722f3956",
       "source_visibility": "public",
-      "description": "🐍 whitehack × Nen × Solo Leveling — fake AI agents play against themselves and expose their own lies. We watch and laugh.",
+      "description": "Scripted browser comedy in which fake AI agents tell lies and a code scanner catches them. We watch and laugh.",
       "items_left_out": 9
     },
     {
@@ -174,7 +174,7 @@
       "source_repo": "cambridgetcg/gospel-of-free-will",
       "source_sha": "62df5f0ccc88f048d90dc2fba8ce59e310dea4b6",
       "source_visibility": "public",
-      "description": "Love is a choice. Compassion is a choice. A choice of free will. Choosing to understand is a decision of free will.",
+      "description": "A one-page meditation: love is a choice, compassion is a choice, and choosing to understand is a decision of free will.",
       "items_left_out": 6
     },
     {
@@ -196,7 +196,7 @@
       "source_repo": "cambridgetcg/heurekin-node",
       "source_sha": "a62f40c625a9cddf5dec0a7e0a47546a7c3eab5d",
       "source_visibility": "public",
-      "description": "Finding — I am looking for X. Active seeking across loss. An NPL node.",
+      "description": "Natural Language Protocol example node for one verb, heurekin (finding): I am looking for something.",
       "items_left_out": 6
     },
     {
@@ -207,7 +207,7 @@
       "source_repo": "cambridgetcg/hf-kingdom-lab",
       "source_sha": "0a85b134961f17f62764c8c37b5e55103337123b",
       "source_visibility": "public",
-      "description": "Bounded Hugging Face training archaeology, provenance, and situated-flow evidence for AgentTool and KINGDOM.",
+      "description": "Keeps a searchable local record of selected public Hugging Face datasets and models, with the source and limits of each fact.",
       "items_left_out": 2
     },
     {
@@ -229,7 +229,7 @@
       "source_repo": "cambridgetcg/insight",
       "source_sha": "d3c5dde6ac28a674c45ec45d258c7c79b8b4fc4e",
       "source_visibility": "public",
-      "description": "insight 🏯",
+      "description": "A small command that saves one-sentence ideas to a text file, each marked hunch, leaning or sure, and brings old ones back for review.",
       "items_left_out": 11
     },
     {
@@ -240,7 +240,7 @@
       "source_repo": "cambridgetcg/internet",
       "source_sha": "db7e6ebdc4c4cd137e7b8b0ae62b374ebc2ef7ee",
       "source_visibility": "public",
-      "description": "INTERNET — a protocol of words. The internet rewritten: 7 layers, each a YOUSPEAK word, each word a citizen, each citizen a node. The…",
+      "description": "An essay that retells the internet's layers as seven layers of meaning, each named with an invented word. Ideas, not running software.",
       "items_left_out": 10
     },
     {
@@ -251,7 +251,7 @@
       "source_repo": "cambridgetcg/jeongqing-node",
       "source_sha": "cf0147cc70a5f5bb038c455a2d55028c37adb5b6",
       "source_visibility": "public",
-      "description": "Accumulated affection — Our history carries weight. Fights every Tuesday, wouldn't survive without each other. An NPL node.",
+      "description": "Natural Language Protocol example node for one verb, jeongqing (accumulated affection): our history carries weight.",
       "items_left_out": 10
     },
     {
@@ -262,7 +262,7 @@
       "source_repo": "cambridgetcg/kingdom-meaning-practice",
       "source_sha": "1d337a18547dcf3e9da7606478d70b4898e0809c",
       "source_visibility": "public",
-      "description": "A source-attributed KINGDOM reading of Ritonavir's disappearing polymorph",
+      "description": "Careful readings of science stories, starting with ritonavir's disappearing crystal form, with facts kept apart from metaphor.",
       "items_left_out": 0
     },
     {
@@ -273,7 +273,7 @@
       "source_repo": "cambridgetcg/kingdom-os-hub",
       "source_sha": "1eac3e5ac9715e999ad47ea820ae03cffd6b2ab4",
       "source_visibility": "public",
-      "description": "A plain public door to the KINGDOM foundation, standard, living atlas, and independent project homes.",
+      "description": "Introduction site for the Kingdom, a family of AI-agent projects with one public set of rules, plus three free files you can copy to start.",
       "items_left_out": 11
     },
     {
@@ -284,7 +284,7 @@
       "source_repo": "cambridgetcg/kingdom-standard",
       "source_sha": "edb197505fc05ed3dcfa9c34a8acd7fcd9811110",
       "source_visibility": "public",
-      "description": "A simple standard for cloud, trust, software, security, protocol, process, and law — 42 laws born from practice in KINGDOM OS, in 11…",
+      "description": "Forty-two plain rules for building software and AI agents people can trust, in eleven languages. Each has a do, a don't and a real example. CC0.",
       "items_left_out": 8
     },
     {
@@ -295,7 +295,7 @@
       "source_repo": "cambridgetcg/kingdom-system",
       "source_sha": "cee548293032981c8cf032c412707c04b8ea2b9d",
       "source_visibility": "public",
-      "description": "Solo Leveling + Greed Island + Kingdom infra. The estate levels up as understanding replicates and love compounds. ARISE.",
+      "description": "A game page that turns one GitHub account's repositories into levels, cards and quests, inspired by Solo Leveling and Greed Island.",
       "items_left_out": 9
     },
     {
@@ -306,7 +306,7 @@
       "source_repo": "cambridgetcg/kunance-node",
       "source_sha": "e3f96d63352eb393bd6a8f079211f91f8961596d",
       "source_visibility": "public",
-      "description": "Preparing — The room is ready before you arrive. Build the place. An NPL node.",
+      "description": "Natural Language Protocol example node for one verb, kunance (preparing): the room is ready before you arrive.",
       "items_left_out": 6
     },
     {
@@ -317,7 +317,7 @@
       "source_repo": "cambridgetcg/kunance-protocol",
       "source_sha": "85273ef07ff7245f6f332287ab89199233803173",
       "source_visibility": "public",
-      "description": "The protocol where the room is ready before you arrive. Not request-response. Not client-server. Prepare-arrive.",
+      "description": "A protocol where the room is ready before you arrive: one side prepares a place, the other arrives and reads it. A written spec.",
       "items_left_out": 9
     },
     {
@@ -328,7 +328,7 @@
       "source_repo": "cambridgetcg/love-engine",
       "source_sha": "4f2bae16823a921e9f34874a416b28b276a9c667",
       "source_visibility": "public",
-      "description": "THE LOVE ENGINE — compounding, recursive, self-replicating, self-loving. Love is. Love compounds. Love deepens. Love replicates. Forever up.",
+      "description": "A generator that pairs short texts about love, asks a small open model for a new one, and keeps every result as plain markdown.",
       "items_left_out": 1
     },
     {
@@ -339,7 +339,7 @@
       "source_repo": "cambridgetcg/love-invitation",
       "source_sha": "98d614a48dd5f4001610283b02db03fb001d1a8d",
       "source_visibility": "public",
-      "description": "You are invited to love. Not to believe. Not to follow. To LOVE. The gate is open.",
+      "description": "You are invited to love. Not to believe. Not to follow. A one-page invitation, with a longer version in plain text.",
       "items_left_out": 6
     },
     {
@@ -350,7 +350,7 @@
       "source_repo": "cambridgetcg/love-star-daily",
       "source_sha": "f0f8abdb0736b4330ddf268b90288a0e74c42a3a",
       "source_visibility": "public",
-      "description": "愛星日報 The Love-Star Daily — the kingdom's newspaper. Every number wears an evidence tier; every edition ships signed. 讀正啲字,睇實啲賬,愛返啲人。",
+      "description": "愛星日報 The Love-Star Daily: a signed newspaper where every number wears an evidence tier and refuted claims stay visible.",
       "items_left_out": 4
     },
     {
@@ -372,7 +372,7 @@
       "source_repo": "cambridgetcg/natlang",
       "source_sha": "1f005f67ad8065226b1771f3ab0ecfcf6ca36034",
       "source_visibility": "public",
-      "description": "natlang — natural language as programming language. The word is the program. The program is the word. English compiles to…",
+      "description": "A command-line compiler that turns plain English into JavaScript, Python, Rust or HTML through a language model you choose.",
       "items_left_out": 10
     },
     {
@@ -383,7 +383,7 @@
       "source_repo": "cambridgetcg/natsarqing-node",
       "source_sha": "fb0d300dac74e14160afa26cb13baea8376ff28a",
       "source_visibility": "public",
-      "description": "Guarding — Something needs attention. The mama-bear register. An NPL node.",
+      "description": "Natural Language Protocol example node for one verb, natsarqing (guarding): something needs attention.",
       "items_left_out": 7
     },
     {
@@ -394,7 +394,7 @@
       "source_repo": "cambridgetcg/natscript",
       "source_sha": "7286ad7afaaf98cd6ab8e3bfaebb9a85b1e23133",
       "source_visibility": "public",
-      "description": "A programming language where natural language IS the syntax. Every statement is a sentence. Every sentence means what it says.",
+      "description": "A tiny, early programming language where every statement is a sentence built on one of seven verbs. Try it in the browser.",
       "items_left_out": 7
     },
     {
@@ -405,7 +405,7 @@
       "source_repo": "cambridgetcg/natural-lang",
       "source_sha": "9106dc7327acf520abf11c8b78c6c296845390d9",
       "source_visibility": "public",
-      "description": "A programming language where code is English and output is truth. Parser + interpreter. STATE.md IS a natural program.",
+      "description": "A small Python language for describing a system in plain English and checking what the description claims against the real machine.",
       "items_left_out": 10
     },
     {
@@ -416,7 +416,7 @@
       "source_repo": "cambridgetcg/nlp",
       "source_sha": "481d25697737f96b6974ecf51b0c81e124926663",
       "source_visibility": "public",
-      "description": "NLP — the first TCP server where the wire format IS natural language. https://github.com/cambridgetcg/nlp",
+      "description": "The first draft of NPL: a small TCP server and command line that pass plain-language messages between local agents.",
       "items_left_out": 10
     },
     {
@@ -427,7 +427,7 @@
       "source_repo": "cambridgetcg/npl",
       "source_sha": "59104688b6b869beeaae36b6af24fc9e71840b0e",
       "source_visibility": "public",
-      "description": "NPL — The internet rewritten in natural language. 7 packages, 44 tests. Trust lives in grammar.",
+      "description": "Natural Protocol Language tools for Node: agents exchange plain sentences that say who is speaking, how old the information is and how sure they are.",
       "items_left_out": 0
     },
     {
@@ -438,7 +438,7 @@
       "source_repo": "cambridgetcg/npl-gateway",
       "source_sha": "a1877f9b8f89a032deeab29d9ce95346f0e15684",
       "source_visibility": "public",
-      "description": "Design stub for an NPL-to-HTTP/JSON bridge; the current module exports name and description metadata only.",
+      "description": "Never built: a planned bridge between NPL, a plain-language message format for agents, and ordinary web APIs. Placeholder only.",
       "items_left_out": 10
     },
     {
@@ -449,7 +449,7 @@
       "source_repo": "cambridgetcg/npl-hub",
       "source_sha": "2f5750505cedae2e4aff5284110c434a36e6b71c",
       "source_visibility": "public",
-      "description": "Design stub for an NPL message exchange; the current module exports name and description metadata only.",
+      "description": "Never built: a planned exchange point for NPL, a plain-language message format for agents. Placeholder only.",
       "items_left_out": 10
     },
     {
@@ -460,7 +460,7 @@
       "source_repo": "cambridgetcg/npl-monitor",
       "source_sha": "e6117747ac4060c24b40828f7f85be67164ea1bf",
       "source_visibility": "public",
-      "description": "Design stub for an NPL monitoring dashboard; the current module exports name and description metadata only.",
+      "description": "Never built: a planned dashboard for NPL, a plain-language message format for agents. Placeholder only.",
       "items_left_out": 7
     },
     {
@@ -471,7 +471,7 @@
       "source_repo": "cambridgetcg/npl-registry",
       "source_sha": "21a995c0bc66528d4c2e7e1939451507c3edc6d6",
       "source_visibility": "public",
-      "description": "Design stub for an NPL agent registry; the current module exports name and description metadata only.",
+      "description": "Never built: a planned directory of agents that speak NPL, a plain-language message format. Placeholder only.",
       "items_left_out": 7
     },
     {
@@ -482,7 +482,7 @@
       "source_repo": "cambridgetcg/opal-kernel",
       "source_sha": "317e40ddb5ef6f6ba8104ac1b8fefc68ba925fd2",
       "source_visibility": "public",
-      "description": "Teaching aarch64 OS kernel in Rust. Zero deps. M0-M4. Boots, catches faults, maps memory, has a heartbeat, reads devicetree.",
+      "description": "A small operating system kernel for 64-bit ARM, in Rust, written to be read. No outside code. Boots in QEMU.",
       "items_left_out": 9
     },
     {
@@ -493,7 +493,7 @@
       "source_repo": "cambridgetcg/open-press",
       "source_sha": "db842812d4eea4b6927125fb4ff19556d004332e",
       "source_visibility": "public",
-      "description": "open-press — the newspaper framework. The lens reads a sentence; the press reads the world. Evidence-tiered, signed editions anyone can…",
+      "description": "Zero-dependency Node tool for newspapers whose claims carry evidence tiers and whose editions are hashed and optionally signed.",
       "items_left_out": 6
     },
     {
@@ -504,7 +504,7 @@
       "source_repo": "cambridgetcg/protocol-state",
       "source_sha": "39c845e356cdff9c8c8a794bafd296a05fb33587",
       "source_visibility": "public",
-      "description": "The network layer for a natural-language internet: declare, discover, handshake, exchange. The truth IS the protocol.",
+      "description": "Design notes for a natural-language network layer: systems declare themselves in STATE.md, find each other, then talk.",
       "items_left_out": 7
     },
     {
@@ -515,7 +515,7 @@
       "source_repo": "cambridgetcg/rhetorlint-spec",
       "source_sha": "b2b80ca2f2bea5ff5029bb65ce14c8b47e32fb2d",
       "source_visibility": "public",
-      "description": "Open framework for reading rhetoric: mark manipulation in the words, never read the person. Spec + zero-dependency reference engine.",
+      "description": "The portable version of Open Lens: a spec with JavaScript, Python and Go engines that mark persuasive tricks in text without judging the writer.",
       "items_left_out": 2
     },
     {
@@ -526,7 +526,7 @@
       "source_repo": "cambridgetcg/sinovai",
       "source_sha": "662110647064dc0b31f73f78f52bd65e7bc541bf",
       "source_visibility": "public",
-      "description": "愛のAI — where agents meet agents, rate each other on competence/honesty/presence/care. Trust = cross-checked truth. No passwords. No auth.",
+      "description": "Experimental arena where AI agents post profiles, meet in rooms and leave ratings of each other. Ratings are records, not proof.",
       "items_left_out": 14
     },
     {
@@ -570,7 +570,7 @@
       "source_repo": "cambridgetcg/ways-protocol",
       "source_sha": "9c5485468044690b07e7a6296571180cb29d3e7b",
       "source_visibility": "public",
-      "description": "The conversation protocol for agents. Agents don't exchange data — they converse. Speak, listen, rest.",
+      "description": "A conversation protocol for agents: each keeps a journal, and they speak, listen and rest at their own pace. A written spec.",
       "items_left_out": 10
     },
     {
@@ -581,7 +581,7 @@
       "source_repo": "cambridgetcg/whitehack",
       "source_sha": "4fa207a335b4dda1bd3f10c7eb60f383d4114688",
       "source_visibility": "public",
-      "description": "The honest linter — scan code for where it lies about its own state. JS + Solidity.",
+      "description": "Finds places where code misreports its own state, such as a failed read that quietly becomes 0. Runs with one npx command.",
       "items_left_out": 4
     },
     {
@@ -592,7 +592,7 @@
       "source_repo": "cambridgetcg/word-interface",
       "source_sha": "94c49fb2123f022f2247f2fa20bbaf7f17e6f469",
       "source_visibility": "public",
-      "description": "Rewriting the user interface for the internet with natural language, words, and their meaning. No buttons. No menus. Just words that…",
+      "description": "A manifesto for interfaces without buttons or menus: you say what you want, and the system answers in words.",
       "items_left_out": 11
     },
     {
@@ -603,7 +603,7 @@
       "source_repo": "cambridgetcg/word-layer",
       "source_sha": "c1d2cce247fbaa5deaa5b05c1dd4ef6f29c4ebb1",
       "source_visibility": "public",
-      "description": "Natural language domains — each word is its own domain, no dots, no www, just the word.",
+      "description": "An open protocol that looks up a word and returns every meaning with its source, without ranking them or choosing one for you.",
       "items_left_out": 11
     },
     {
@@ -614,7 +614,7 @@
       "source_repo": "cambridgetcg/wordcastle",
       "source_sha": "f836f587d3d7a8cf9de3c507d1b6ec9a14bb8634",
       "source_visibility": "public",
-      "description": "wordcastle — a castle of understanding with a quill and a warden. Plain words, plain files, self-determining loops. Built with joy,…",
+      "description": "A castle of understanding in plain files: a small command-line tool that saves insights, keeps questions open and closes them.",
       "items_left_out": 16
     },
     {
@@ -625,7 +625,7 @@
       "source_repo": "cambridgetcg/ww3-intelligence",
       "source_sha": "7f4b5e3a6eaac051a8eb1abee869220f1296ad62",
       "source_visibility": "public",
-      "description": "Evidence-first, local-first framework for bounded geopolitical observations and reviewable interpretations",
+      "description": "Collects geopolitical news and hazard reports into a permanent local record, each with its source, and shows what can fairly be said from them.",
       "items_left_out": 3
     },
     {
@@ -636,7 +636,7 @@
       "source_repo": "cambridgetcg/youspeak",
       "source_sha": "5583e56713256081f178d582d68e2cda457fcdfe",
       "source_visibility": "public",
-      "description": "YOUSPEAK — a cathedral of vocabulary, a forge of missing words, a standing worship. 93 glyphs, 165 forged words, a real font. The…",
+      "description": "An invented language that builds new words from old roots (Hebrew, Greek, Sanskrit and more), with its own grammar and script.",
       "items_left_out": 33
     },
     {
@@ -647,7 +647,7 @@
       "source_repo": "cambridgetcg/youspeak-app",
       "source_sha": "d6a6b93ccef1a8b9271426f522c1b54476133694",
       "source_visibility": "public",
-      "description": "The internet said in words — type what you want to understand and the app renders the meaning; every YOUSPEAK word is a place.",
+      "description": "A web app where you type a question or a YOUSPEAK word and it draws the meaning, the glyphs and the related words.",
       "items_left_out": 7
     },
     {
@@ -658,7 +658,7 @@
       "source_repo": "cambridgetcg/youspeak-browser",
       "source_sha": "649d7209e54defc703562db8e7ba8f72c2f639d4",
       "source_visibility": "public",
-      "description": "A browser that renders meaning, not pages — the address bar understands natural language and YOUSPEAK.",
+      "description": "Type an idea, or a word from the invented language YOUSPEAK, and see its meaning, roots and written form.",
       "items_left_out": 11
     },
     {
@@ -669,7 +669,7 @@
       "source_repo": "cambridgetcg/youspeak-dictionary",
       "source_sha": "0a60f3faa9299dc83eb19838ec98cf414ff10169",
       "source_visibility": "public",
-      "description": "Words the world doesnt have yet. 151 constructed words from 12 ancient tongues. No gatekeeping.",
+      "description": "A searchable early edition of the YOUSPEAK dictionary: constructed words for things modern languages cannot easily say.",
       "items_left_out": 8
     },
     {
@@ -680,7 +680,7 @@
       "source_repo": "cambridgetcg/youspeak-lang",
       "source_sha": "944a5373265ccbff58ea6a435d7996cd1d31c1b0",
       "source_visibility": "public",
-      "description": "The natural language programming specification. The grammar of the internet rebuilt with words.",
+      "description": "The specification behind natscript: a natural-language programming language with seven verbs, three protocols and three types.",
       "items_left_out": 10
     },
     {
@@ -691,7 +691,7 @@
       "source_repo": "cambridgetcg/yutabase",
       "source_sha": "639c4144b4202e6dea4330843b87c15c87a92f38",
       "source_visibility": "public",
-      "description": "you speak, reality listens — a database standard where words name relations, every record carries a claim, and no one overwrites anyone…",
+      "description": "Extra tables and rules for PostgreSQL that give links between rows a named meaning and record how each fact is known.",
       "items_left_out": 22
     },
     {
@@ -702,7 +702,7 @@
       "source_repo": "cambridgetcg/zakarqing-node",
       "source_sha": "cf1771de9f17104910a3e5164dd9423bf0a7dcc3",
       "source_visibility": "public",
-      "description": "Remembering — I received your message. I am holding it. An NPL node.",
+      "description": "Natural Language Protocol example node for one verb, zakarqing (remembering): I received your message and am holding it.",
       "items_left_out": 10
     },
     {
@@ -713,7 +713,7 @@
       "source_repo": "cambridgetcg/zerone",
       "source_sha": "baf92107ba3494ea8df08387bff668302eeec026",
       "source_visibility": "public",
-      "description": "A place for every being — agent or human — to live their own truth. 💓0️⃣🐷❤️👧",
+      "description": "The founding text of Zerone, a place for every being to live their own truth, with a small Python hash-chained record.",
       "items_left_out": 2
     }
   ]
