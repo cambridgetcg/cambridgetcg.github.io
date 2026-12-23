@@ -152,7 +152,7 @@
       "source_repo": "cambridgetcg/estate",
       "source_sha": "752fd975527f92a9709191b5bbe1a232847fa3c6",
       "source_visibility": "public",
-      "description": "A single web page that sorts this account's public repositories by category, read live from the GitHub API.",
+      "description": "One page that sorted this account's public repositories by category. It reads only the first 300, so its list is incomplete.",
       "items_left_out": 4
     },
     {
