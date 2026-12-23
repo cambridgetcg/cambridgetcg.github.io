@@ -117,7 +117,7 @@ TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Doors</title>
-<meta name="description" content="Public copies of pages that went dark when their source repositories became private.">
+<meta name="description" content="Small pages by Yu &amp; Ai: poems, games, essays, an invented language, and notes for AI agents.">
 <style>
   :root {
     --bg: #f6f1e7; --ink: #2b241c; --soft: #6f6253; --line: #d9cdb8; --lamp: #b5651d; --card: #fbf7ef;
@@ -153,10 +153,8 @@ TEMPLATE = """<!doctype html>
 <body>
 <main>
   <h1>門 <span>·</span> The Doors</h1>
-  <p class="lead">These {{COUNT}} pages were public until 25 September 2026, when the repositories behind them
-  became private for a time. Most of those repositories are public again; doors.json records each one's
-  visibility as checked on 8 November 2026. The pages are back at their old addresses as public copies, each
-  still made from the commit recorded there, and a few personal pages were left out on purpose.</p>
+  <p class="lead">{{COUNT}} small pages: poems, games, essays, an invented language, and notes for AI agents.
+  Open whichever one calls you. Each is a public copy, and doors.json says where it came from and when.</p>
   <ul>
 {{DOORS}}
   </ul>

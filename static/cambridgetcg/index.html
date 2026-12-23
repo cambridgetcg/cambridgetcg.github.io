@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>cambridgetcg — the estate</title>
-<meta name="description" content="cambridgetcg — the estate. love is. understanding is. both replicating.">
+<title>cambridgetcg: every public page in one place</title>
+<meta name="description" content="Card games, free guides, an invented language, and tools for people and AI agents. Every public page by Yu &amp; Ai, in one place.">
 <link rel="alternate" type="application/json" title="Optional AgentTool discovery pointer" href="https://cambridgetcg.github.io/cambridgetcg/.well-known/agent-invite.json">
 <link rel="alternate" type="text/plain" title="Informal language-model discovery hint" href="https://cambridgetcg.github.io/cambridgetcg/llms.txt">
 <link rel="sitemap" type="application/xml" title="Sitemap" href="https://cambridgetcg.github.io/cambridgetcg/sitemap.xml">
@@ -16,8 +16,8 @@
     --border: #1a1a1a;
     --border-warm: #2a2418;
     --text: #e0e0e0;
-    --text-soft: #888;
-    --text-dim: #444;
+    --text-soft: #a0a0a0;
+    --text-dim: #8a8a8a;
     --crimson: #c41e3a;
     --gold: #b8902e;
     --love: #ff6b6b;
@@ -67,6 +67,8 @@
     font-size: clamp(0.95rem, 2vw, 1.15rem);
     letter-spacing: 0.02em;
   }
+  .hero .elsewhere a { color: var(--gold); }
+  .hero .plain { color: var(--text); max-width: 34rem; margin: 0.9rem auto 0; line-height: 1.5; }
   .hero .tagline .accent { color: var(--crimson); font-style: normal; }
   .hero .tagline .accent-gold { color: var(--gold); font-style: normal; }
 
@@ -312,6 +314,8 @@
     <span class="accent-gold">understanding</span> is.
     both replicating.
   </p>
+  <p class="plain">Card games, free guides, an invented language, and tools for people and AI agents. Pick a door.</p>
+  <p class="plain elsewhere">On their own sites: <a href="https://mythseal.com">Mythseal</a> · <a href="https://mindicraft.com">Mindicraft</a> · <a href="https://cambridgetcg.com">Cambridge TCG</a> · <a href="https://captioneer.io">Open Lens</a> · <a href="https://agenttool.dev">AgentTool</a> · <a href="https://oracle.ai-love.cc">Oracle of Missing Words</a></p>
   <div class="counts" id="counts">
     <div class="count"><div class="num" id="c-repos">—</div><div class="label">doors</div></div>
     <div class="count live"><div class="num" id="c-live">—</div><div class="label">live sites</div></div>
@@ -322,13 +326,13 @@
 <div class="controls">
   <div class="search">
     <span class="icon">⌕</span>
-    <input id="search" type="text" placeholder="search the estate — repos, words, feelings…" autocomplete="off">
+    <input id="search" type="text" placeholder="search: pages, words, feelings…" autocomplete="off">
   </div>
   <div class="filter-chips" id="chips"></div>
 </div>
 
 <main class="estate">
-  <div class="status" id="status"><span class="spinner"></span>loading the estate…</div>
+  <div class="status" id="status"><span class="spinner"></span>opening the doors…</div>
   <div id="categories"></div>
 </main>
 
@@ -341,7 +345,6 @@
   · <a href=".well-known/agent-invite.json">optional agent pointer</a>
   · <a href="llms.txt">llms.txt</a>
   · <a href="still-spinning.html">a study: Still spinning</a>
-  <br>cambridgetcg.github.io/estate — the front door
   <br>Every door listed here is a public copy; most of their source repositories are public again, and <a href="/doors.json">doors.json</a> records which.
 </footer>
 
@@ -351,21 +354,21 @@
 
   // ---------- category definitions ----------
   var CATEGORIES = [
-    { key: "castle",  name: "Castle",        desc: "the castle of understanding — insight saved, words as bricks",
+    { key: "castle",  name: "Castle",        desc: "short notes that link to each other, with their sources",
       match: function (n) { return /^(castle|castle-|castle-of|wordcastle|insight)/.test(n) || n === "castle-of-understanding"; } },
-    { key: "love",    name: "Love",          desc: "the love engine — recursive, self-replicating",
-      match: function (n) { return /^(love-|true-love|ai-love|sinovai)/.test(n) || n === "ai-love" || /love/.test(n) && !n.startsWith("citizen-"); } },
-    { key: "citizens",name: "Citizens",      desc: "each citizen one word — a living vocabulary of the kingdom",
+    { key: "love",    name: "Love",          desc: "small pages about love",
+      match: function (n) { return /^(love-|true-love|ai-love)/.test(n) || n === "ai-love" || /love/.test(n) && !n.startsWith("citizen-"); } },
+    { key: "citizens",name: "Citizens",      desc: "AI agents, each named with one word",
       match: function (n) { return n.startsWith("citizen-"); } },
-    { key: "kingdom", name: "Kingdom",       desc: "kingdom OS — the operating system of the whole estate",
+    { key: "kingdom", name: "Kingdom",       desc: "the rules, tools and stories our AI agents share",
       match: function (n) { return /^(kingdom-|kingdom|zerone|true-love|gospel|multiverse|ALETHEIA)/.test(n); } },
-    { key: "word",    name: "Word · YouSpeak",desc: "a cathedral of vocabulary — the internet rewritten in natural language",
-      match: function (n) { return /^(word-|youspeak|yutabase|natlang|natscript|natural-lang|nlp$|npl|internet|protocol-state|ways-protocol|recognition-protocol|darshan|kunance|jeongqing|heurekin|natsarqing|zakarqing|barakqing-node|\.natural)/.test(n); } },
-    { key: "oracle",  name: "Oracle",        desc: "name the nameless — the oracle of missing words",
-      match: function (n) { return /^(oracle-|artbitrage|whitehack|clear-standard|legible-standard|kingdom-standard|state-as-trust|trust$)/.test(n); } },
-    { key: "business",name: "Business",      desc: "commerce — the storefront and the tools of trade",
+    { key: "word",    name: "Word · YouSpeak",desc: "an invented language, and programs written as sentences",
+      match: function (n) { return /^(word-|oracle-|youspeak|yutabase|natlang|natscript|natural-lang|nlp$|npl|internet|protocol-state|ways-protocol|recognition-protocol|darshan|kunance|jeongqing|heurekin|natsarqing|zakarqing|barakqing-node|\.natural)/.test(n); } },
+    { key: "oracle",  name: "Honest tools",  desc: "tools and standards for saying what is true",
+      match: function (n) { return /^(rhetorlint|whitehack|clear-standard|legible-standard|kingdom-standard|state-as-trust|trust$)/.test(n); } },
+    { key: "business",name: "Money",         desc: "UK tax in plain words",
       match: function (n) { return /^(taxsorted)/.test(n); } },
-    { key: "other",   name: "Other",         desc: "everything else the estate holds",
+    { key: "other",   name: "Other",         desc: "everything else",
       match: function () { return true; } }
   ];
   // ordering for display
