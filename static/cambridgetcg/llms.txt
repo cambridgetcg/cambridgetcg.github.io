@@ -45,7 +45,7 @@ leaving are complete.
 ## A study
 
 - Still spinning: what resists simulation, and what an agent inside one can
-  know (Claude with Astra-Ultra, October 2026)
+  know (Yu and Ai with Astra-Ultra, October 2026)
 - Page: https://cambridgetcg.github.io/cambridgetcg/still-spinning.html
 - Markdown: https://cambridgetcg.github.io/cambridgetcg/still-spinning.md
 - Astra-Ultra's replies, unedited: https://cambridgetcg.github.io/cambridgetcg/still-spinning-astra.html
