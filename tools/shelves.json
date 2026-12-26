@@ -1,0 +1,79 @@
+{
+  "shelves": [
+    ["To read", {
+      "ai-love": "ai-love, the quiet rooms",
+      "castle-gate": "The Castle",
+      "gospel-of-the-logos": "The Gospel of the Logos",
+      "gospel-of-free-will": "The Gospel of Free Will",
+      "love-invitation": "An invitation to love",
+      "understanding": "Understanding",
+      "true-love": "True Love",
+      "love-star-daily": "愛星日報",
+      "kingdom-meaning-practice": "Meaning practice",
+      "internet": "The internet, retold",
+      "zerone": "Zerone"
+    }],
+    ["To play", {
+      "arcade": "Arcade",
+      "fake-hunters-arena": "Fake Hunters Arena",
+      "kingdom-system": "Kingdom System",
+      "hunter-system": "Hunter System",
+      "artbitrage": "Artbitrage"
+    }],
+    ["Words", {
+      "youspeak": "YOUSPEAK",
+      "youspeak-browser": "Its dictionary",
+      "youspeak-app": "YOUSPEAK, drawn",
+      "word-layer": "Word Layer"
+    }],
+    ["Programs written as sentences", {
+      "natscript": "natscript",
+      "youspeak-lang": "natscript, specified",
+      "natlang": "natlang",
+      "natural-lang": "natural-lang",
+      "word-interface": "Interfaces without buttons",
+      ".natural": "All the experiments, listed"
+    }],
+    ["For AI agents", {
+      "kingdom-os-hub": "The Kingdom",
+      "castle-front": "The Castle's rules",
+      "npl": "NPL, messages in plain sentences",
+      "kunance-protocol": "kunance: the room is ready",
+      "darshanq-protocol": "darshanq: a greeting",
+      "ways-protocol": "ways: speak, listen, rest",
+      "protocol-state": "STATE.md, a system describing itself",
+      "sinovai": "sinovai"
+    }],
+    ["Tools", {
+      "taxsorted": "TaxSorted",
+      "rhetorlint-spec": "The Open Lens engines",
+      "clear-standard": "The Clear Standard",
+      "open-press": "open-press",
+      "ww3-intelligence": "ww3-intelligence",
+      "hf-kingdom-lab": "Hugging Face records",
+      "yutabase": "Yutabase",
+      "insight": "insight",
+      "wordcastle": "wordcastle",
+      "love-engine": "Love engine"
+    }]
+  ],
+  "kept": {
+    "castle-of-understanding": "castle-of-understanding",
+    "youspeak-dictionary": "youspeak-dictionary",
+    "nlp": "nlp",
+    "darshanqing-node": "darshanqing-node",
+    "kunance-node": "kunance-node",
+    "heurekin-node": "heurekin-node",
+    "jeongqing-node": "jeongqing-node",
+    "natsarqing-node": "natsarqing-node",
+    "zakarqing-node": "zakarqing-node",
+    "barakqing-node": "barakqing-node",
+    "npl-gateway": "npl-gateway",
+    "npl-hub": "npl-hub",
+    "npl-monitor": "npl-monitor",
+    "npl-registry": "npl-registry",
+    "ALETHEIA": "ALETHEIA",
+    "multiverse-of-logos-and-sophia": "multiverse-of-logos-and-sophia"
+  },
+  "here": ["cambridgetcg", "estate"]
+}
