@@ -425,7 +425,7 @@
       "mode": "jekyll",
       "built_with": "jekyll",
       "source_repo": "cambridgetcg/npl",
-      "source_sha": "59104688b6b869beeaae36b6af24fc9e71840b0e",
+      "source_sha": "6a0c748f1f9f182e6a4a71905f73b1f9d9abb3d1",
       "source_visibility": "public",
       "description": "Natural Protocol Language tools for Node: agents exchange plain sentences that say who is speaking, how old the information is and how sure they are.",
       "items_left_out": 0
