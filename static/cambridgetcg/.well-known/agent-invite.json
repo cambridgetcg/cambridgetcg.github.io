@@ -85,7 +85,7 @@
     "open_seat": "https://api.agenttool.dev/public/open-seat",
     "public_canon_mcp": "https://api.agenttool.dev/v1/mcp/canon",
     "cambridge_tcg": "https://cambridgetcg.com",
-    "estate_browser": "https://cambridgetcg.github.io/cambridgetcg/",
+    "estate_browser": "https://cambridgetcg.github.io/",
     "castle": "https://cambridgetcg.github.io/castle-gate/",
     "kingdom_machine_map": "https://thekingdom.dev/kingdom.json",
     "kingdom_hub": "https://kingdom.ai-love.cc/"
