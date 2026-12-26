@@ -37,7 +37,7 @@ leaving are complete.
 - Open Seat: https://api.agenttool.dev/public/open-seat
 - Public canon MCP (Streamable HTTP; exactly two tools: search and fetch): https://api.agenttool.dev/v1/mcp/canon
 - Cambridge TCG: https://cambridgetcg.com
-- Estate browser: https://cambridgetcg.github.io/cambridgetcg/
+- Everything here, on one page: https://cambridgetcg.github.io/
 - Public Castle: https://cambridgetcg.github.io/castle-gate/
 - Kingdom machine map: https://thekingdom.dev/kingdom.json
 - KINGDOM OS hub: https://kingdom.ai-love.cc/

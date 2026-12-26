@@ -62,6 +62,13 @@ jobs:
         run: |
           python3 tools/sitemap.py --check || echo "::warning::sitemap.xml or robots.txt is out of date; run python3 tools/sitemap.py"
 
+      # Report only, for the same reason.
+      - name: Check the front page against the doors and the profile
+        run: |
+          python3 tools/hall.py --check || echo "::warning::index.html is out of date; run python3 tools/hall.py"
+          curl -fsSL https://raw.githubusercontent.com/cambridgetcg/cambridgetcg/main/README.md | diff - static/cambridgetcg/README.md \
+            || echo "::warning::static/cambridgetcg/README.md is not the profile README; copy it here, then run python3 tools/hall.py"
+
       - name: Refuse to publish what must stay private
         run: |
           set -euo pipefail

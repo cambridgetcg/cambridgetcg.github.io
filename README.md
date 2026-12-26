@@ -1,10 +1,10 @@
 # The Doors
 
-This repository serves https://cambridgetcg.github.io/: public copies of pages
-that were public until 25 September 2026, when the repositories behind them
-became private for a time. Most of those repositories are public again. Each
-door is back at its old address, and this repository holds only what each door
-showed visitors.
+This repository serves https://cambridgetcg.github.io/: the front page of this
+account, and public copies of pages that were public until 25 September 2026,
+when the repositories behind them became private for a time. Most of those
+repositories are public again. Each door is back at its old address, and this
+repository holds only what each door showed visitors.
 
 ## What a copy contains
 
@@ -43,6 +43,12 @@ looks like a credential, and it runs gitleaks over the built site.
 To update the doors, stage reviewed copies and run:
 
     python3 tools/assemble.py STAGE_DIR APPROVED_SLUGS_FILE DESCRIPTIONS_JSON
+
+[tools/hall.py](tools/hall.py) writes [index.html](index.html), the one front
+page. Its welcome and first two lists come from the profile README, kept here
+as `static/cambridgetcg/README.md`; the rest comes from doors.json, sorted by
+[tools/shelves.json](tools/shelves.json). A door with no shelf stops it. The
+older front pages at `/cambridgetcg/` and `/estate/` lead here.
 
 The last step of that, [tools/sitemap.py](tools/sitemap.py), writes
 [sitemap.xml](sitemap.xml) and [robots.txt](robots.txt). The sitemap lists the
