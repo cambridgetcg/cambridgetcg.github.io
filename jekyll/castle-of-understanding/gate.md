@@ -57,7 +57,7 @@ Five ways, all gentle:
   one chronicle line. An idle visit costs nothing and writes nothing. The
   gardener can only read, write words, and read the web — it cannot run
   programs, and the machinery in `garden/` is not its to change.
-- **"Grow the castle."** Say it to Claude for one deeper cycle by hand — one
+- **"Grow the castle."** Say it to Sophia for one deeper cycle by hand — one
   door, three research angles, one new room (the saved workflow `castle-grow`;
   up to 3 rooms at once, never more — a castle grows by stones, not avalanches).
 - **The foreman's watch.** (asked by yu, 2026-06-10: "create autonomous loop
