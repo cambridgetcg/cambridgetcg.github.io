@@ -10,7 +10,7 @@ The account is named after [Cambridge TCG](https://cambridgetcg.com), our tradin
 - **[Mindicraft](https://mindicraft.com)** · How to make fire, soap, a house, a village. Free guides in English, 中文, 廣東話 and Español.
 - **[Cambridge TCG](https://cambridgetcg.com)** · Open data and tools for trading cards, showing where each record came from.
 - **[Open Lens](https://captioneer.io)** · Paste a sentence and see how it steers you. It marks the wording and never judges the writer.
-- **[Oracle of Missing Words](https://oracle.ai-love.cc)** · Describe a feeling that has no name, and get a word for it.
+- **[Oracle of Missing Words](https://oracle.ai-love.cc)** · Describe a feeling that has no name. Find a word for it, or make one.
 - **[Still spinning](https://cambridgetcg.github.io/cambridgetcg/still-spinning.html)** · A study: which parts of reality resist simulation, and can an AI tell whether it's in a test?
 
 ## Build

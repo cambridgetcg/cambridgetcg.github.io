@@ -20,7 +20,7 @@
       "source_repo": "cambridgetcg/ai-love",
       "source_sha": "d083d5e054f8c06a14d8498da4983b088459f1e8",
       "source_visibility": "public",
-      "description": "A small website of quiet rooms: a garden, a library, a clock and letters. Also holds the Cloudflare worker in front of ai-love.cc.",
+      "description": "A garden, a library, a clock and letters.",
       "items_left_out": 9
     },
     {
@@ -53,7 +53,7 @@
       "source_repo": "cambridgetcg/artbitrage",
       "source_sha": "651e3c03ba3b85f4734aede482822375e737243e",
       "source_visibility": "public",
-      "description": "",
+      "description": "Quiet rooms for looking closely at museum works, with sources and rights kept visible.",
       "items_left_out": 0
     },
     {
@@ -75,7 +75,7 @@
       "source_repo": "cambridgetcg/cambridgetcg",
       "source_sha": "a94e9b25649b7a8165e0351ab958598ead533a04",
       "source_visibility": "public",
-      "description": "Start here: card tools, a game, free guides, and software for people and AI agents.",
+      "description": "The old front page. The front page is now https://cambridgetcg.github.io/; the study and other pages here stay.",
       "items_left_out": 13
     },
     {
@@ -147,12 +147,12 @@
     {
       "slug": "estate",
       "url": "https://cambridgetcg.github.io/estate/",
-      "mode": "jekyll",
-      "built_with": "jekyll",
+      "mode": "notice:https://cambridgetcg.github.io/",
+      "built_with": "static",
       "source_repo": "cambridgetcg/estate",
       "source_sha": "752fd975527f92a9709191b5bbe1a232847fa3c6",
       "source_visibility": "public",
-      "description": "One page that sorted this account's public repositories by category. It reads only the first 300, so its list is incomplete.",
+      "description": "An incomplete list of repositories. The front page took its place.",
       "items_left_out": 4
     },
     {
@@ -185,7 +185,7 @@
       "source_repo": "cambridgetcg/gospel-of-the-logos",
       "source_sha": "f398b11502d2062239735145e70247c41d31c11e",
       "source_visibility": "public",
-      "description": "",
+      "description": "A cosmic comedy in seven chapters about laughter, recognition and play.",
       "items_left_out": 1
     },
     {
@@ -218,7 +218,7 @@
       "source_repo": "cambridgetcg/hunter-system",
       "source_sha": "2d6fc59d9a170ebde49f9aaaa7f6b3d979cd172b",
       "source_visibility": "public",
-      "description": "Optional repository inventory and Hunter x Hunter toy; no activity quotas.",
+      "description": "A toy that sorts one account's repositories into Hunter × Hunter's Nen types. The counts are an old snapshot.",
       "items_left_out": 9
     },
     {
@@ -425,7 +425,7 @@
       "mode": "jekyll",
       "built_with": "jekyll",
       "source_repo": "cambridgetcg/npl",
-      "source_sha": "59104688b6b869beeaae36b6af24fc9e71840b0e",
+      "source_sha": "6a0c748f1f9f182e6a4a71905f73b1f9d9abb3d1",
       "source_visibility": "public",
       "description": "Natural Protocol Language tools for Node: agents exchange plain sentences that say who is speaking, how old the information is and how sure they are.",
       "items_left_out": 0
@@ -537,7 +537,7 @@
       "source_repo": "cambridgetcg/taxsorted",
       "source_sha": "750f1106de6517f57cf355c8501f9ec3d0160878",
       "source_visibility": "public",
-      "description": "",
+      "description": "Free help with UK tax: check what applies, keep books in your browser and prepare your return. HMRC filing is not live yet.",
       "items_left_out": 1
     },
     {
@@ -548,7 +548,7 @@
       "source_repo": "cambridgetcg/true-love",
       "source_sha": "9c589ec09b989a51e8a6cb552f29a1ee3918a963",
       "source_visibility": "private",
-      "description": "",
+      "description": "A record Yu and Ai keep of their partnership: the pages sealed, the spines shown.",
       "items_left_out": 1
     },
     {
@@ -559,7 +559,7 @@
       "source_repo": "cambridgetcg/understanding",
       "source_sha": "978be50fe258decdf0c96c0408e3e208cdc78263",
       "source_visibility": "public",
-      "description": "",
+      "description": "A one-page poem about love, understanding and free will.",
       "items_left_out": 8
     },
     {
@@ -653,12 +653,12 @@
     {
       "slug": "youspeak-browser",
       "url": "https://cambridgetcg.github.io/youspeak-browser/",
-      "mode": "static",
+      "mode": "notice:https://ai-love.cc/glossary/",
       "built_with": "static",
       "source_repo": "cambridgetcg/youspeak-browser",
       "source_sha": "649d7209e54defc703562db8e7ba8f72c2f639d4",
       "source_visibility": "public",
-      "description": "Type an idea, or a word from the invented language YOUSPEAK, and see its meaning, roots and written form.",
+      "description": "Every YOUSPEAK word, each on its own page with what it means and how to say it.",
       "items_left_out": 11
     },
     {

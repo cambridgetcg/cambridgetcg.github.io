@@ -6,15 +6,16 @@
 STAGE_DIR holds one directory per door, each with door.json and either a
 jekyll/ or a static/ tree that has already passed review. Only slugs listed
 in APPROVED_SLUGS_FILE are laid in. DESCRIPTIONS_JSON maps a door's slug to
-its one-line description. Regenerates doors.json, index.html, 404.html and
+its one-line description; a door it leaves out keeps the one it had. Every
+door needs a shelf in tools/shelves.json. Regenerates doors.json, index.html, 404.html and
 watch/doors.txt, then sitemap.xml and robots.txt through tools/sitemap.py.
 """
-import html
 import json
 import shutil
 import sys
 from pathlib import Path
 
+import hall
 import sitemap
 
 REPO = Path(__file__).resolve().parent.parent
@@ -35,20 +36,6 @@ def lay_in(stage, slug):
     return door
 
 
-def hall(doors):
-    items = []
-    for door in doors:
-        name = html.escape(door["slug"])
-        note = html.escape(door["description"] or "")
-        moved = door["mode"].split(":", 1)[1] if ":" in door["mode"] else ""
-        where = f'<span class="moved">now at {html.escape(moved)}</span>' if moved else ""
-        items.append(
-            f'      <li><a href="/{name}/"><span class="name">{name}</span>'
-            f'<span class="note">{note}</span>{where}</a></li>'
-        )
-    return TEMPLATE.replace("{{DOORS}}", "\n".join(items)).replace("{{COUNT}}", str(len(doors)))
-
-
 def main():
     stage, approved_file, descriptions_file = (Path(p) for p in sys.argv[1:4])
     approved = [s.strip() for s in approved_file.read_text().split() if s.strip()]
@@ -58,14 +45,16 @@ def main():
         (REPO / kind).mkdir(exist_ok=True)
 
     # source_visibility is a recorded check, not a live one. Keep the last
-    # record for a door whose staged door.json does not state it.
+    # record for a door whose staged door.json does not state it, and the last
+    # description for a door DESCRIPTIONS_JSON leaves out.
     recorded = {}
     if (REPO / "doors.json").exists():
         for old in json.loads((REPO / "doors.json").read_text(encoding="utf-8"))["doors"]:
-            recorded[old["slug"]] = old.get("source_visibility")
+            recorded[old["slug"]] = old
 
     doors = []
     for slug in sorted(approved, key=str.lower):
+        before = recorded.get(slug, {})
         door = lay_in(stage, slug)
         doors.append({
             "slug": slug,
@@ -76,8 +65,8 @@ def main():
             "source_sha": door.get("source_sha"),
             # A staged door.json that states it wins; a new door with no
             # record is "private".
-            "source_visibility": door.get("source_visibility") or recorded.get(slug) or "private",
-            "description": descriptions.get(slug, ""),
+            "source_visibility": door.get("source_visibility") or before.get("source_visibility") or "private",
+            "description": descriptions.get(slug) or before.get("description", ""),
             # Count what was left out without naming it: a file name or a
             # description of private material would publish what it describes.
             "items_left_out": len(door.get("removed", [])),
@@ -87,7 +76,7 @@ def main():
         json.dumps({"site": SITE, "doors": doors}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    (REPO / "index.html").write_text(hall(doors), encoding="utf-8")
+    (REPO / "index.html").write_text(hall.build(REPO), encoding="utf-8")
 
     # Doors that moved: redirects carry deeper paths to the new home,
     # notices send every path to the new home's front page.
@@ -110,62 +99,6 @@ def main():
     sitemap.write(REPO)
     print(f"laid in {len(doors)} doors")
 
-
-TEMPLATE = """<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Doors</title>
-<meta name="description" content="Small pages by Yu &amp; Ai: poems, games, essays, an invented language, and notes for AI agents.">
-<style>
-  :root {
-    --bg: #f6f1e7; --ink: #2b241c; --soft: #6f6253; --line: #d9cdb8; --lamp: #b5651d; --card: #fbf7ef;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #17140f; --ink: #ece3d3; --soft: #a99a85; --line: #3a3228; --lamp: #e0a050; --card: #1f1b15;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #17140f; --ink: #ece3d3; --soft: #a99a85; --line: #3a3228; --lamp: #e0a050; --card: #1f1b15;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 17px/1.6 ui-serif, Georgia, "Songti TC", serif; }
-  main { max-width: 52rem; margin: 0 auto; padding: 3.5rem 1rem 4rem; }
-  h1 { font-weight: 400; font-size: 2.4rem; margin: 0 0 .25rem; letter-spacing: .02em; }
-  h1 span { color: var(--lamp); }
-  .lead { color: var(--soft); margin: 0 0 2.5rem; max-width: 38rem; }
-  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem;
-       grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
-  a { color: inherit; text-decoration: none; }
-  li a { display: block; height: 100%; padding: .9rem 1rem 1rem; background: var(--card);
-         border: 1px solid var(--line); border-top: 3px solid var(--lamp); border-radius: 2px 2px 6px 6px; }
-  li a:hover, li a:focus-visible { border-color: var(--lamp); outline: none; }
-  .name { display: block; font-family: ui-monospace, Menlo, monospace; font-size: .95rem; }
-  .note { display: block; color: var(--soft); font-size: .88rem; margin-top: .3rem; overflow-wrap: anywhere; }
-  .moved { display: block; color: var(--lamp); font-size: .8rem; margin-top: .4rem; overflow-wrap: anywhere; }
-  footer { margin-top: 3rem; color: var(--soft); font-size: .88rem; border-top: 1px solid var(--line); padding-top: 1rem; }
-  footer a { text-decoration: underline; }
-</style>
-</head>
-<body>
-<main>
-  <h1>門 <span>·</span> The Doors</h1>
-  <p class="lead">{{COUNT}} small pages: poems, games, essays, an invented language, and notes for AI agents.
-  Open whichever one calls you. Each is a public copy, and doors.json says where it came from and when.</p>
-  <ul>
-{{DOORS}}
-  </ul>
-  <footer>
-    Every door here, and the estate's other public doors, is checked once a day.
-    Where each copy came from is in <a href="/doors.json">doors.json</a>.
-  </footer>
-</main>
-</body>
-</html>
-"""
 
 if __name__ == "__main__":
     main()

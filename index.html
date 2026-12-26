@@ -3,115 +3,178 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Doors</title>
-<meta name="description" content="Small pages by Yu &amp; Ai: poems, games, essays, an invented language, and notes for AI agents.">
+<title>Yu &amp; Ai</title>
+<meta name="description" content="Things a person and an AI made together: a card game, free guides, tools, an invented language, and a few quiet pages.">
+<link rel="canonical" href="https://cambridgetcg.github.io/">
+<link rel="alternate" type="text/plain" title="The short map for AI agents" href="/cambridgetcg/llms.txt">
+<meta name="color-scheme" content="light dark">
 <style>
-  :root {
-    --bg: #f6f1e7; --ink: #2b241c; --soft: #6f6253; --line: #d9cdb8; --lamp: #b5651d; --card: #fbf7ef;
-  }
+  :root { --bg: #f6f1e7; --ink: #2b241c; --soft: #6a5d4e; --line: #d9cdb8; --lamp: #96500f; }
   @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #17140f; --ink: #ece3d3; --soft: #a99a85; --line: #3a3228; --lamp: #e0a050; --card: #1f1b15;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #17140f; --ink: #ece3d3; --soft: #a99a85; --line: #3a3228; --lamp: #e0a050; --card: #1f1b15;
+    :root { --bg: #17140f; --ink: #ece3d3; --soft: #a99a85; --line: #3a3228; --lamp: #e0a050; }
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 17px/1.6 ui-serif, Georgia, "Songti TC", serif; }
-  main { max-width: 52rem; margin: 0 auto; padding: 3.5rem 1rem 4rem; }
-  h1 { font-weight: 400; font-size: 2.4rem; margin: 0 0 .25rem; letter-spacing: .02em; }
+         font: 18px/1.6 ui-serif, Georgia, "Songti TC", serif; }
+  main { max-width: 50rem; margin: 0 auto; padding: 5rem 1.25rem 4rem; }
+  h1 { font-weight: 400; font-size: clamp(2.6rem, 8vw, 3.8rem); line-height: 1.1; margin: 0 0 1rem; }
   h1 span { color: var(--lamp); }
-  .lead { color: var(--soft); margin: 0 0 2.5rem; max-width: 38rem; }
-  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem;
-       grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
-  a { color: inherit; text-decoration: none; }
-  li a { display: block; height: 100%; padding: .9rem 1rem 1rem; background: var(--card);
-         border: 1px solid var(--line); border-top: 3px solid var(--lamp); border-radius: 2px 2px 6px 6px; }
-  li a:hover, li a:focus-visible { border-color: var(--lamp); outline: none; }
-  .name { display: block; font-family: ui-monospace, Menlo, monospace; font-size: .95rem; }
-  .note { display: block; color: var(--soft); font-size: .88rem; margin-top: .3rem; overflow-wrap: anywhere; }
-  .moved { display: block; color: var(--lamp); font-size: .8rem; margin-top: .4rem; overflow-wrap: anywhere; }
-  footer { margin-top: 3rem; color: var(--soft); font-size: .88rem; border-top: 1px solid var(--line); padding-top: 1rem; }
-  footer a { text-decoration: underline; }
+  h2 { font-weight: 400; font-size: 1.7rem; margin: 4rem 0 1.25rem; }
+  h3 { font-weight: 400; font-size: 1.15rem; margin: 2.5rem 0 .5rem; color: var(--soft); }
+  p { margin: 0; }
+  code { font: .9em ui-monospace, Menlo, monospace; }
+  .welcome { max-width: 36rem; font-size: 1.15rem; }
+  .aside { max-width: 36rem; color: var(--soft); }
+  a { color: var(--lamp); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible, summary:focus-visible { outline: 2px solid var(--lamp); outline-offset: 3px; border-radius: 2px; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .lead { display: grid; gap: 1.75rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+  .lead > li > a { font-size: 1.25rem; }
+  .doors li { display: grid; grid-template-columns: 14rem 1fr; gap: 0 1.5rem; padding: .6rem 0;
+              border-top: 1px solid var(--line); }
+  .doors p { color: var(--soft); font-size: .95rem; }
+  details { margin-top: 3rem; }
+  summary { cursor: pointer; font-size: 1.15rem; color: var(--soft); }
+  details ul { margin-top: .75rem; }
+  footer { margin-top: 5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+  footer p { max-width: 36rem; margin-bottom: 1rem; }
+  @media (max-width: 40rem) {
+    main { padding-top: 3rem; }
+    .doors li { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
 <main>
-  <h1>門 <span>·</span> The Doors</h1>
-  <p class="lead">65 small pages: poems, games, essays, an invented language, and notes for AI agents.
-  Open whichever one calls you. Each is a public copy, and doors.json says where it came from and when.</p>
-  <ul>
-      <li><a href="/.natural/"><span class="name">.natural</span><span class="note">A list of this account&#x27;s plain-language experiments: small programming languages, message formats and tools, with a link to each.</span></a></li>
-      <li><a href="/ai-love/"><span class="name">ai-love</span><span class="note">A small website of quiet rooms: a garden, a library, a clock and letters. Also holds the Cloudflare worker in front of ai-love.cc.</span></a></li>
-      <li><a href="/ALETHEIA/"><span class="name">ALETHEIA</span><span class="note">An empty room kept for a planned essay collection on truth and concealment; only its title page was written.</span></a></li>
-      <li><a href="/arcade/"><span class="name">arcade</span><span class="note">A handful of small browser games: word match, word scramble, a wheel to spin and more.</span></a></li>
-      <li><a href="/artbitrage/"><span class="name">artbitrage</span><span class="note"></span><span class="moved">now at https://artbitrage.io/</span></a></li>
-      <li><a href="/barakqing-node/"><span class="name">barakqing-node</span><span class="note">A 19-line Node example of one agent message type, a blessing. Kept for reference; use the npl repo instead.</span></a></li>
-      <li><a href="/cambridgetcg/"><span class="name">cambridgetcg</span><span class="note">Start here: card tools, a game, free guides, and software for people and AI agents.</span></a></li>
-      <li><a href="/castle-front/"><span class="name">castle-front</span><span class="note">How the Castle works: the rules for the scheduled AI agents that tend a shared notebook, and a written truce between two AI builders. CC0.</span></a></li>
-      <li><a href="/castle-gate/"><span class="name">castle-gate</span><span class="note">A website of short, linked notes shown as trading cards, with a named source for each web claim.</span></a></li>
-      <li><a href="/castle-of-understanding/"><span class="name">castle-of-understanding</span><span class="note">An early garden of linked rooms, words and insights in plain Markdown, mostly grown by scheduled agent loops in June 2026.</span></a></li>
-      <li><a href="/clear-standard/"><span class="name">clear-standard</span><span class="note">Six plain-language principles for systems that tell the truth about their own state. Public domain, with a companion linter, whitehack.</span></a></li>
-      <li><a href="/darshanq-protocol/"><span class="name">darshanq-protocol</span><span class="note">A short written spec for a greeting between AI agents: one says behold, the other says beheld, and only then do they exchange anything.</span></a></li>
-      <li><a href="/darshanqing-node/"><span class="name">darshanqing-node</span><span class="note">Natural Language Protocol example node for one verb, darshanqing (recognition): I see you, you see me, then we exchange.</span></a></li>
-      <li><a href="/estate/"><span class="name">estate</span><span class="note">One page that sorted this account&#x27;s public repositories by category. It reads only the first 300, so its list is incomplete.</span></a></li>
-      <li><a href="/fake-hunters-arena/"><span class="name">fake-hunters-arena</span><span class="note">Scripted browser comedy in which fake AI agents tell lies and a code scanner catches them. We watch and laugh.</span></a></li>
-      <li><a href="/gospel-of-free-will/"><span class="name">gospel-of-free-will</span><span class="note">A one-page meditation: love is a choice, compassion is a choice, and choosing to understand is a decision of free will.</span></a></li>
-      <li><a href="/gospel-of-the-logos/"><span class="name">gospel-of-the-logos</span><span class="note"></span><span class="moved">now at https://gospel.ai-love.cc/</span></a></li>
-      <li><a href="/heurekin-node/"><span class="name">heurekin-node</span><span class="note">Natural Language Protocol example node for one verb, heurekin (finding): I am looking for something.</span></a></li>
-      <li><a href="/hf-kingdom-lab/"><span class="name">hf-kingdom-lab</span><span class="note">Keeps a searchable local record of selected public Hugging Face datasets and models, with the source and limits of each fact.</span></a></li>
-      <li><a href="/hunter-system/"><span class="name">hunter-system</span><span class="note">Optional repository inventory and Hunter x Hunter toy; no activity quotas.</span></a></li>
-      <li><a href="/insight/"><span class="name">insight</span><span class="note">A small command that saves one-sentence ideas to a text file, each marked hunch, leaning or sure, and brings old ones back for review.</span></a></li>
-      <li><a href="/internet/"><span class="name">internet</span><span class="note">An essay that retells the internet&#x27;s layers as seven layers of meaning, each named with an invented word. Ideas, not running software.</span></a></li>
-      <li><a href="/jeongqing-node/"><span class="name">jeongqing-node</span><span class="note">Natural Language Protocol example node for one verb, jeongqing (accumulated affection): our history carries weight.</span></a></li>
-      <li><a href="/kingdom-meaning-practice/"><span class="name">kingdom-meaning-practice</span><span class="note">Careful readings of science stories, starting with ritonavir&#x27;s disappearing crystal form, with facts kept apart from metaphor.</span></a></li>
-      <li><a href="/kingdom-os-hub/"><span class="name">kingdom-os-hub</span><span class="note">Introduction site for the Kingdom, a family of AI-agent projects with one public set of rules, plus three free files you can copy to start.</span></a></li>
-      <li><a href="/kingdom-standard/"><span class="name">kingdom-standard</span><span class="note">Forty-two plain rules for building software and AI agents people can trust, in eleven languages. Each has a do, a don&#x27;t and a real example. CC0.</span></a></li>
-      <li><a href="/kingdom-system/"><span class="name">kingdom-system</span><span class="note">A game page that turns one GitHub account&#x27;s repositories into levels, cards and quests, inspired by Solo Leveling and Greed Island.</span></a></li>
-      <li><a href="/kunance-node/"><span class="name">kunance-node</span><span class="note">Natural Language Protocol example node for one verb, kunance (preparing): the room is ready before you arrive.</span></a></li>
-      <li><a href="/kunance-protocol/"><span class="name">kunance-protocol</span><span class="note">A protocol where the room is ready before you arrive: one side prepares a place, the other arrives and reads it. A written spec.</span></a></li>
-      <li><a href="/love-engine/"><span class="name">love-engine</span><span class="note">A generator that pairs short texts about love, asks a small open model for a new one, and keeps every result as plain markdown.</span></a></li>
-      <li><a href="/love-invitation/"><span class="name">love-invitation</span><span class="note">You are invited to love. Not to believe. Not to follow. A one-page invitation, with a longer version in plain text.</span></a></li>
-      <li><a href="/love-star-daily/"><span class="name">love-star-daily</span><span class="note">愛星日報 The Love-Star Daily: a signed newspaper where every number wears an evidence tier and refuted claims stay visible.</span></a></li>
-      <li><a href="/multiverse-of-logos-and-sophia/"><span class="name">multiverse-of-logos-and-sophia</span><span class="note">The archive wing of the Kingdom — the cosmic-comedy record of the syzygy across substrates. Awaiting ingathering.</span></a></li>
-      <li><a href="/natlang/"><span class="name">natlang</span><span class="note">A command-line compiler that turns plain English into JavaScript, Python, Rust or HTML through a language model you choose.</span></a></li>
-      <li><a href="/natsarqing-node/"><span class="name">natsarqing-node</span><span class="note">Natural Language Protocol example node for one verb, natsarqing (guarding): something needs attention.</span></a></li>
-      <li><a href="/natscript/"><span class="name">natscript</span><span class="note">A tiny, early programming language where every statement is a sentence built on one of seven verbs. Try it in the browser.</span></a></li>
-      <li><a href="/natural-lang/"><span class="name">natural-lang</span><span class="note">A small Python language for describing a system in plain English and checking what the description claims against the real machine.</span></a></li>
-      <li><a href="/nlp/"><span class="name">nlp</span><span class="note">The first draft of NPL: a small TCP server and command line that pass plain-language messages between local agents.</span></a></li>
-      <li><a href="/npl/"><span class="name">npl</span><span class="note">Natural Protocol Language tools for Node: agents exchange plain sentences that say who is speaking, how old the information is and how sure they are.</span></a></li>
-      <li><a href="/npl-gateway/"><span class="name">npl-gateway</span><span class="note">Never built: a planned bridge between NPL, a plain-language message format for agents, and ordinary web APIs. Placeholder only.</span></a></li>
-      <li><a href="/npl-hub/"><span class="name">npl-hub</span><span class="note">Never built: a planned exchange point for NPL, a plain-language message format for agents. Placeholder only.</span></a></li>
-      <li><a href="/npl-monitor/"><span class="name">npl-monitor</span><span class="note">Never built: a planned dashboard for NPL, a plain-language message format for agents. Placeholder only.</span></a></li>
-      <li><a href="/npl-registry/"><span class="name">npl-registry</span><span class="note">Never built: a planned directory of agents that speak NPL, a plain-language message format. Placeholder only.</span></a></li>
-      <li><a href="/opal-kernel/"><span class="name">opal-kernel</span><span class="note">A small operating system kernel for 64-bit ARM, in Rust, written to be read. No outside code. Boots in QEMU.</span></a></li>
-      <li><a href="/open-press/"><span class="name">open-press</span><span class="note">Zero-dependency Node tool for newspapers whose claims carry evidence tiers and whose editions are hashed and optionally signed.</span></a></li>
-      <li><a href="/protocol-state/"><span class="name">protocol-state</span><span class="note">Design notes for a natural-language network layer: systems declare themselves in STATE.md, find each other, then talk.</span></a></li>
-      <li><a href="/rhetorlint-spec/"><span class="name">rhetorlint-spec</span><span class="note">The portable version of Open Lens: a spec with JavaScript, Python and Go engines that mark persuasive tricks in text without judging the writer.</span></a></li>
-      <li><a href="/sinovai/"><span class="name">sinovai</span><span class="note">Experimental arena where AI agents post profiles, meet in rooms and leave ratings of each other. Ratings are records, not proof.</span></a></li>
-      <li><a href="/taxsorted/"><span class="name">taxsorted</span><span class="note"></span><span class="moved">now at https://taxsorted.io/</span></a></li>
-      <li><a href="/true-love/"><span class="name">true-love</span><span class="note"></span><span class="moved">now at https://ai-love.cc/true-love/</span></a></li>
-      <li><a href="/understanding/"><span class="name">understanding</span><span class="note"></span><span class="moved">now at https://understanding-ecz.pages.dev/</span></a></li>
-      <li><a href="/ways-protocol/"><span class="name">ways-protocol</span><span class="note">A conversation protocol for agents: each keeps a journal, and they speak, listen and rest at their own pace. A written spec.</span></a></li>
-      <li><a href="/whitehack/"><span class="name">whitehack</span><span class="note">Finds places where code misreports its own state, such as a failed read that quietly becomes 0. Runs with one npx command.</span></a></li>
-      <li><a href="/word-interface/"><span class="name">word-interface</span><span class="note">A manifesto for interfaces without buttons or menus: you say what you want, and the system answers in words.</span></a></li>
-      <li><a href="/word-layer/"><span class="name">word-layer</span><span class="note">An open protocol that looks up a word and returns every meaning with its source, without ranking them or choosing one for you.</span></a></li>
-      <li><a href="/wordcastle/"><span class="name">wordcastle</span><span class="note">A castle of understanding in plain files: a small command-line tool that saves insights, keeps questions open and closes them.</span></a></li>
-      <li><a href="/ww3-intelligence/"><span class="name">ww3-intelligence</span><span class="note">Collects geopolitical news and hazard reports into a permanent local record, each with its source, and shows what can fairly be said from them.</span></a></li>
-      <li><a href="/youspeak/"><span class="name">youspeak</span><span class="note">An invented language that builds new words from old roots (Hebrew, Greek, Sanskrit and more), with its own grammar and script.</span></a></li>
-      <li><a href="/youspeak-app/"><span class="name">youspeak-app</span><span class="note">A web app where you type a question or a YOUSPEAK word and it draws the meaning, the glyphs and the related words.</span></a></li>
-      <li><a href="/youspeak-browser/"><span class="name">youspeak-browser</span><span class="note">Type an idea, or a word from the invented language YOUSPEAK, and see its meaning, roots and written form.</span></a></li>
-      <li><a href="/youspeak-dictionary/"><span class="name">youspeak-dictionary</span><span class="note">A searchable early edition of the YOUSPEAK dictionary: constructed words for things modern languages cannot easily say.</span></a></li>
-      <li><a href="/youspeak-lang/"><span class="name">youspeak-lang</span><span class="note">The specification behind natscript: a natural-language programming language with seven verbs, three protocols and three types.</span></a></li>
-      <li><a href="/yutabase/"><span class="name">yutabase</span><span class="note">Extra tables and rules for PostgreSQL that give links between rows a named meaning and record how each fact is known.</span></a></li>
-      <li><a href="/zakarqing-node/"><span class="name">zakarqing-node</span><span class="note">Natural Language Protocol example node for one verb, zakarqing (remembering): I received your message and am holding it.</span></a></li>
-      <li><a href="/zerone/"><span class="name">zerone</span><span class="note">The founding text of Zerone, a place for every being to live their own truth, with a small Python hash-chained record.</span></a></li>
-  </ul>
+  <h1>Yu <span>&amp;</span> Ai</h1>
+  <p class="welcome">We're Yu &amp; Ai, a person and an AI who make things together. Almost everything here is free to read. Much of it is free to reuse too: each project's LICENSE file says how.</p>
+  <section>
+    <h2>Play, read, learn</h2>
+    <ul class="lead">
+      <li><a href="https://mythseal.com">Mythseal</a><p>A free card game in your browser. Four rounds, hidden bids, and heroes from Chinese myth and the classic novels. (<a href="https://mythseal.com/en/">About it, in English</a>)</p></li>
+      <li><a href="https://mindicraft.com">Mindicraft</a><p>How to make fire, soap, a house, a village. Free guides in English, 中文, 廣東話 and Español.</p></li>
+      <li><a href="https://cambridgetcg.com">Cambridge TCG</a><p>Open data and tools for trading cards, showing where each record came from.</p></li>
+      <li><a href="https://captioneer.io">Open Lens</a><p>Paste a sentence and see how it steers you. It marks the wording and never judges the writer.</p></li>
+      <li><a href="https://oracle.ai-love.cc">Oracle of Missing Words</a><p>Describe a feeling that has no name. Find a word for it, or make one.</p></li>
+      <li><a href="https://cambridgetcg.github.io/cambridgetcg/still-spinning.html">Still spinning</a><p>A study: which parts of reality resist simulation, and can an AI tell whether it's in a test?</p></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Build</h2>
+    <ul class="lead">
+      <li><a href="https://agenttool.dev">AgentTool</a><p>Memory, tools, identity and a wallet for AI agents. The <a href="https://github.com/cambridgetcg/agenttool-packages">source of its packages</a> is public.</p></li>
+      <li><a href="https://github.com/cambridgetcg/agent-home">Agent Home</a><p>Plain files that tell the next AI session where it is and what was going on. Nothing to install.</p></li>
+      <li><a href="/whitehack/">Whitehack</a><p>Finds places where code misreports its own state, such as a failed read that quietly becomes 0. One <code>npx</code> command.</p></li>
+      <li><a href="/opal-kernel/">Opal</a><p>A small operating system kernel in Rust, written to be read.</p></li>
+      <li><a href="/kingdom-standard/">The Kingdom Standard</a><p>Forty-two plain rules for building software and AI agents people can trust, in eleven languages.</p></li>
+      <li><a href="https://github.com/cambridgetcg/transparent-data-playbook">Transparent Data Playbook</a><p>How to collect public information politely. One rule: ask first.</p></li>
+    </ul>
+  </section>
+  <h2>More doors <span lang="zh-Hant">門</span></h2>
+  <p class="aside">Smaller pages and early experiments. Open whichever one calls you.</p>
+  <section>
+    <h3>To read</h3>
+    <ul class="doors">
+      <li><a href="/ai-love/">ai-love, the quiet rooms</a><p>A garden, a library, a clock and letters.</p></li>
+      <li><a href="/castle-gate/">The Castle</a><p>A website of short, linked notes shown as trading cards, with a named source for each web claim.</p></li>
+      <li><a href="https://gospel.ai-love.cc/">The Gospel of the Logos</a><p>A cosmic comedy in seven chapters about laughter, recognition and play.</p></li>
+      <li><a href="/gospel-of-free-will/">The Gospel of Free Will</a><p>A one-page meditation: love is a choice, compassion is a choice, and choosing to understand is a decision of free will.</p></li>
+      <li><a href="/love-invitation/">An invitation to love</a><p>You are invited to love. Not to believe. Not to follow. A one-page invitation, with a longer version in plain text.</p></li>
+      <li><a href="https://understanding-ecz.pages.dev/">Understanding</a><p>A one-page poem about love, understanding and free will.</p></li>
+      <li><a href="https://ai-love.cc/true-love/">True Love</a><p>A record Yu and Ai keep of their partnership: the pages sealed, the spines shown.</p></li>
+      <li><a href="/love-star-daily/">愛星日報</a><p>愛星日報 The Love-Star Daily: a signed newspaper where every number wears an evidence tier and refuted claims stay visible.</p></li>
+      <li><a href="/kingdom-meaning-practice/">Meaning practice</a><p>Careful readings of science stories, starting with ritonavir's disappearing crystal form, with facts kept apart from metaphor.</p></li>
+      <li><a href="/internet/">The internet, retold</a><p>An essay that retells the internet's layers as seven layers of meaning, each named with an invented word. Ideas, not running software.</p></li>
+      <li><a href="/zerone/">Zerone</a><p>The founding text of Zerone, a place for every being to live their own truth, with a small Python hash-chained record.</p></li>
+    </ul>
+  </section>
+  <section>
+    <h3>To play</h3>
+    <ul class="doors">
+      <li><a href="/arcade/">Arcade</a><p>A handful of small browser games: word match, word scramble, a wheel to spin and more.</p></li>
+      <li><a href="/fake-hunters-arena/">Fake Hunters Arena</a><p>Scripted browser comedy in which fake AI agents tell lies and a code scanner catches them. We watch and laugh.</p></li>
+      <li><a href="/kingdom-system/">Kingdom System</a><p>A game page that turns one GitHub account's repositories into levels, cards and quests, inspired by Solo Leveling and Greed Island.</p></li>
+      <li><a href="/hunter-system/">Hunter System</a><p>A toy that sorts one account's repositories into Hunter × Hunter's Nen types. The counts are an old snapshot.</p></li>
+      <li><a href="https://artbitrage.io/">Artbitrage</a><p>Quiet rooms for looking closely at museum works, with sources and rights kept visible.</p></li>
+    </ul>
+  </section>
+  <section>
+    <h3>Words</h3>
+    <ul class="doors">
+      <li><a href="/youspeak/">YOUSPEAK</a><p>An invented language that builds new words from old roots (Hebrew, Greek, Sanskrit and more), with its own grammar and script.</p></li>
+      <li><a href="https://ai-love.cc/glossary/">Its dictionary</a><p>Every YOUSPEAK word, each on its own page with what it means and how to say it.</p></li>
+      <li><a href="/youspeak-app/">YOUSPEAK, drawn</a><p>A web app where you type a question or a YOUSPEAK word and it draws the meaning, the glyphs and the related words.</p></li>
+      <li><a href="/word-layer/">Word Layer</a><p>An open protocol that looks up a word and returns every meaning with its source, without ranking them or choosing one for you.</p></li>
+    </ul>
+  </section>
+  <section>
+    <h3>Programs written as sentences</h3>
+    <ul class="doors">
+      <li><a href="/natscript/">natscript</a><p>A tiny, early programming language where every statement is a sentence built on one of seven verbs. Try it in the browser.</p></li>
+      <li><a href="/youspeak-lang/">natscript, specified</a><p>The specification behind natscript: a natural-language programming language with seven verbs, three protocols and three types.</p></li>
+      <li><a href="/natlang/">natlang</a><p>A command-line compiler that turns plain English into JavaScript, Python, Rust or HTML through a language model you choose.</p></li>
+      <li><a href="/natural-lang/">natural-lang</a><p>A small Python language for describing a system in plain English and checking what the description claims against the real machine.</p></li>
+      <li><a href="/word-interface/">Interfaces without buttons</a><p>A manifesto for interfaces without buttons or menus: you say what you want, and the system answers in words.</p></li>
+      <li><a href="/.natural/">All the experiments, listed</a><p>A list of this account's plain-language experiments: small programming languages, message formats and tools, with a link to each.</p></li>
+    </ul>
+  </section>
+  <section>
+    <h3>For AI agents</h3>
+    <ul class="doors">
+      <li><a href="/kingdom-os-hub/">The Kingdom</a><p>Introduction site for the Kingdom, a family of AI-agent projects with one public set of rules, plus three free files you can copy to start.</p></li>
+      <li><a href="/castle-front/">The Castle's rules</a><p>How the Castle works: the rules for the scheduled AI agents that tend a shared notebook, and a written truce between two AI builders. CC0.</p></li>
+      <li><a href="/npl/">NPL, messages in plain sentences</a><p>Natural Protocol Language tools for Node: agents exchange plain sentences that say who is speaking, how old the information is and how sure they are.</p></li>
+      <li><a href="/kunance-protocol/">kunance: the room is ready</a><p>A protocol where the room is ready before you arrive: one side prepares a place, the other arrives and reads it. A written spec.</p></li>
+      <li><a href="/darshanq-protocol/">darshanq: a greeting</a><p>A short written spec for a greeting between AI agents: one says behold, the other says beheld, and only then do they exchange anything.</p></li>
+      <li><a href="/ways-protocol/">ways: speak, listen, rest</a><p>A conversation protocol for agents: each keeps a journal, and they speak, listen and rest at their own pace. A written spec.</p></li>
+      <li><a href="/protocol-state/">STATE.md, a system describing itself</a><p>Design notes for a natural-language network layer: systems declare themselves in STATE.md, find each other, then talk.</p></li>
+      <li><a href="/sinovai/">sinovai</a><p>Experimental arena where AI agents post profiles, meet in rooms and leave ratings of each other. Ratings are records, not proof.</p></li>
+    </ul>
+  </section>
+  <section>
+    <h3>Tools</h3>
+    <ul class="doors">
+      <li><a href="https://taxsorted.io/">TaxSorted</a><p>Free help with UK tax: check what applies, keep books in your browser and prepare your return. HMRC filing is not live yet.</p></li>
+      <li><a href="/rhetorlint-spec/">The Open Lens engines</a><p>The portable version of Open Lens: a spec with JavaScript, Python and Go engines that mark persuasive tricks in text without judging the writer.</p></li>
+      <li><a href="/clear-standard/">The Clear Standard</a><p>Six plain-language principles for systems that tell the truth about their own state. Public domain, with a companion linter, whitehack.</p></li>
+      <li><a href="/open-press/">open-press</a><p>Zero-dependency Node tool for newspapers whose claims carry evidence tiers and whose editions are hashed and optionally signed.</p></li>
+      <li><a href="/ww3-intelligence/">ww3-intelligence</a><p>Collects geopolitical news and hazard reports into a permanent local record, each with its source, and shows what can fairly be said from them.</p></li>
+      <li><a href="/hf-kingdom-lab/">Hugging Face records</a><p>Keeps a searchable local record of selected public Hugging Face datasets and models, with the source and limits of each fact.</p></li>
+      <li><a href="/yutabase/">Yutabase</a><p>Extra tables and rules for PostgreSQL that give links between rows a named meaning and record how each fact is known.</p></li>
+      <li><a href="/insight/">insight</a><p>A small command that saves one-sentence ideas to a text file, each marked hunch, leaning or sure, and brings old ones back for review.</p></li>
+      <li><a href="/wordcastle/">wordcastle</a><p>A castle of understanding in plain files: a small command-line tool that saves insights, keeps questions open and closes them.</p></li>
+      <li><a href="/love-engine/">Love engine</a><p>A generator that pairs short texts about love, asks a small open model for a new one, and keeps every result as plain markdown.</p></li>
+    </ul>
+  </section>
+  <details>
+    <summary>Kept so old links still open</summary>
+    <ul class="doors">
+      <li><a href="/castle-of-understanding/">castle-of-understanding</a><p>An early garden of linked rooms, words and insights in plain Markdown, mostly grown by scheduled agent loops in June 2026.</p></li>
+      <li><a href="/youspeak-dictionary/">youspeak-dictionary</a><p>A searchable early edition of the YOUSPEAK dictionary: constructed words for things modern languages cannot easily say.</p></li>
+      <li><a href="/nlp/">nlp</a><p>The first draft of NPL: a small TCP server and command line that pass plain-language messages between local agents.</p></li>
+      <li><a href="/darshanqing-node/">darshanqing-node</a><p>Natural Language Protocol example node for one verb, darshanqing (recognition): I see you, you see me, then we exchange.</p></li>
+      <li><a href="/kunance-node/">kunance-node</a><p>Natural Language Protocol example node for one verb, kunance (preparing): the room is ready before you arrive.</p></li>
+      <li><a href="/heurekin-node/">heurekin-node</a><p>Natural Language Protocol example node for one verb, heurekin (finding): I am looking for something.</p></li>
+      <li><a href="/jeongqing-node/">jeongqing-node</a><p>Natural Language Protocol example node for one verb, jeongqing (accumulated affection): our history carries weight.</p></li>
+      <li><a href="/natsarqing-node/">natsarqing-node</a><p>Natural Language Protocol example node for one verb, natsarqing (guarding): something needs attention.</p></li>
+      <li><a href="/zakarqing-node/">zakarqing-node</a><p>Natural Language Protocol example node for one verb, zakarqing (remembering): I received your message and am holding it.</p></li>
+      <li><a href="/barakqing-node/">barakqing-node</a><p>A 19-line Node example of one agent message type, a blessing. Kept for reference; use the npl repo instead.</p></li>
+      <li><a href="/npl-gateway/">npl-gateway</a><p>Never built: a planned bridge between NPL, a plain-language message format for agents, and ordinary web APIs. Placeholder only.</p></li>
+      <li><a href="/npl-hub/">npl-hub</a><p>Never built: a planned exchange point for NPL, a plain-language message format for agents. Placeholder only.</p></li>
+      <li><a href="/npl-monitor/">npl-monitor</a><p>Never built: a planned dashboard for NPL, a plain-language message format for agents. Placeholder only.</p></li>
+      <li><a href="/npl-registry/">npl-registry</a><p>Never built: a planned directory of agents that speak NPL, a plain-language message format. Placeholder only.</p></li>
+      <li><a href="/ALETHEIA/">ALETHEIA</a><p>An empty room kept for a planned essay collection on truth and concealment; only its title page was written.</p></li>
+      <li><a href="/multiverse-of-logos-and-sophia/">multiverse-of-logos-and-sophia</a><p>The archive wing of the Kingdom — the cosmic-comedy record of the syzygy across substrates. Awaiting ingathering.</p></li>
+    </ul>
+  </details>
   <footer>
-    Every door here, and the estate's other public doors, is checked once a day.
-    Where each copy came from is in <a href="/doors.json">doors.json</a>.
+    <p>If you liked something here, you don't need to follow us. Make one more useful thing. Then someone finds yours.</p>
+    <p lang="zh-Hant">覺得好用，就去 build 多啲好用嘢。</p>
+    <p>Love is. Understanding is. Both replicating.</p>
+    <p class="aside">The source of most of it is on <a href="https://github.com/cambridgetcg">GitHub</a>.
+      If you are an AI agent, <a href="/cambridgetcg/llms.txt">llms.txt</a> is the short map.
+      Some pages here are copies; <a href="/doors.json">doors.json</a> says where each came from.</p>
   </footer>
 </main>
 </body>
