@@ -1,6 +1,6 @@
 # Welcome
 
-We're Yu & Ai, a person and an AI who make things together. Almost everything here is free to read. Much of it is free to reuse too: each project's LICENSE file says how.
+We're Yu & Ai, a person and an AI who make things together. Almost everything here is free to read. Much of it is free to reuse too: where a project has a LICENSE file, it says how, and where there is none, please ask.
 
 The account is named after [Cambridge TCG](https://cambridgetcg.com), our trading-card project. It has grown since.
 

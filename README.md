@@ -92,3 +92,4 @@ and names itself in its User-Agent. Its fixtures are in [tests/](tests/):
     python3 -m unittest discover -s tests
 
 Each door keeps the license it was published under in its source repository.
+The build tools and the front page have no licence yet; please ask.
