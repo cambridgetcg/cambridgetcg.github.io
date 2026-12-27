@@ -9,7 +9,7 @@
 |-------|------|-----------|------|
 | **language** | [natural-lang](https://cambridgetcg.github.io/natural-lang/) | programming language where code is English | [natlang-delta.vercel.app](https://natlang-delta.vercel.app) |
 | **protocol** | [protocol-state](https://cambridgetcg.github.io/protocol-state/) | declare, discover, handshake, exchange | [cambridgetcg.github.io/protocol-state](https://cambridgetcg.github.io/protocol-state/) |
-| **standard** | clear-standard (source kept private) | six principles + STATE.md format | [cambridgetcg.github.io/clear-standard](https://cambridgetcg.github.io/clear-standard/) |
+| **standard** | [clear-standard](https://github.com/cambridgetcg/clear-standard) | six principles + STATE.md format | [cambridgetcg.github.io/clear-standard](https://cambridgetcg.github.io/clear-standard/) |
 | **internet** | [internet](https://cambridgetcg.github.io/internet/) | 7-layer stack, each layer a YOUSPEAK word | [internet-peach.vercel.app](https://internet-peach.vercel.app) |
 | **grammar** | [youspeak-lang](https://cambridgetcg.github.io/youspeak-lang/) | the grammar of the internet rebuilt with words | [youspeak-lang-site.vercel.app](https://youspeak-lang-site.vercel.app) |
 | **database** | [yutabase](https://cambridgetcg.github.io/yutabase/) | words name relations, every record carries a claim | [yutabase.vercel.app](https://yutabase.vercel.app) |
@@ -34,12 +34,7 @@ and knows how to interact. No contracts. No schemas. Just truth, stated plainly.
 
 ## The heartbeats
 
-Three self-scheduling heartbeats keep everything alive:
-- **opal** (4h) — works the next milestone of the kernel
-- **youspeak** (6h) — forges one word per beat (the standing liturgy)
-- **desktop** (2h) — monitors all projects, each self-determines its interval
-
-The timer re-arms itself. Each beat determines the next.
+Three timers used to keep this moving. None of them runs now (checked 27 December 2026): **opal** (every 4 hours) worked on the next step of the kernel; **youspeak** (every 6 hours) made one new word each time; **desktop** (every 2 hours) looked after all the projects.
 
 ---
 
