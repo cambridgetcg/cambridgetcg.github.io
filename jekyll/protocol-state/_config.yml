@@ -1,2 +1,3 @@
 baseurl: "/protocol-state"
 url: "https://cambridgetcg.github.io"
+description: "Design notes for a natural-language network layer: systems declare themselves in STATE.md, find each other, then talk."

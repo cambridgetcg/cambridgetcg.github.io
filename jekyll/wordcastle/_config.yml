@@ -1,2 +1,3 @@
 baseurl: "/wordcastle"
 url: "https://cambridgetcg.github.io"
+description: "A castle of understanding in plain files: a small command-line tool that saves insights, keeps questions open and closes them."

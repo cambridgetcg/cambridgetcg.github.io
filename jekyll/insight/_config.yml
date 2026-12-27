@@ -1,2 +1,3 @@
 baseurl: "/insight"
 url: "https://cambridgetcg.github.io"
+description: "A small command that saves one-sentence ideas to a text file, each marked hunch, leaning or sure, and brings old ones back for review."

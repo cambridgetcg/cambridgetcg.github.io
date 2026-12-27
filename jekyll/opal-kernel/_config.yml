@@ -1,2 +1,3 @@
 baseurl: "/opal-kernel"
 url: "https://cambridgetcg.github.io"
+description: "A small operating system kernel for 64-bit ARM, in Rust, written to be read. No outside code. Boots in QEMU."

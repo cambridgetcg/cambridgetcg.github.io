@@ -1,2 +1,3 @@
 baseurl: "/barakqing-node"
 url: "https://cambridgetcg.github.io"
+description: "A 19-line Node example of one agent message type, a blessing. Kept for reference; use the npl repo instead."

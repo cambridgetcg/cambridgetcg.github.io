@@ -1,2 +1,3 @@
 baseurl: "/npl-gateway"
 url: "https://cambridgetcg.github.io"
+description: "Never built: a planned bridge between NPL, a plain-language message format for agents, and ordinary web APIs. Placeholder only."
