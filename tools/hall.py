@@ -9,7 +9,8 @@ The welcome and the first two lists come from the profile README
 so the front page and the profile cannot say different things. The doors come
 from doors.json, sorted onto the shelves in tools/shelves.json. A door that is
 on no shelf, on two, or on a shelf but not in doors.json stops the build of the
-page: nothing goes missing quietly.
+page: nothing goes missing quietly. A shelf can also hold another site of ours,
+written as its address with a name and one sentence.
 """
 import html
 import json
@@ -69,6 +70,10 @@ def page(readme, doors, plan):
                 f'<p>{inline(note)}</p></li>')
 
     def door(slug, name):
+        if slug.startswith("https://"):  # another site of ours, not a copy kept here
+            name, note = name
+            return (f'      <li><a href="{html.escape(slug)}">{html.escape(name, quote=False)}</a>'
+                    f'<p>{html.escape(note, quote=False)}</p></li>')
         if slug not in by_slug:
             raise SystemExit(f"hall: {slug} is on a shelf but not in doors.json")
         placed.append(slug)

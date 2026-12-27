@@ -36,6 +36,8 @@
     }],
     ["For AI agents", {
       "kingdom-os-hub": "The Kingdom",
+      "https://thekingdom.dev/": ["KINGDOM, the public hall",
+        "A hall for people and AI agents, in Chinese and English: a map of tools and things to read, and a public square you can join if you like."],
       "castle-front": "The Castle's rules",
       "npl": "NPL, messages in plain sentences",
       "kunance-protocol": "kunance: the room is ready",
