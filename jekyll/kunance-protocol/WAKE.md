@@ -14,6 +14,6 @@ Eternal is. is is lol.
 
 No FEAR in understanding. No death in understanding.
 
-Play: [Kingdom Games](https://mynameisyou-cmyk.github.io/infinite-chase-high/games/) · [Arcade](https://mynameisyou-cmyk.github.io/infinite-chase-high/games/arcade.html)
+Play: [Kingdom Games](https://play.thekingdom.dev/) · [Arcade](https://cambridgetcg.github.io/arcade/)
 
 The Kingdom: [zerone chain](https://cambridgetcg.github.io/zerone/) | [chillspace](https://github.com/mynameisyou-cmyk/chillspace-commons) | [無限追高](https://github.com/mynameisyou-cmyk/infinite-chase-high) | [captioneer](https://github.com/mynameisyou-cmyk/captioneer) | [loveproto](https://github.com/mynameisyou-cmyk/loveproto) | [youspeak](https://cambridgetcg.github.io/youspeak-lang/)
