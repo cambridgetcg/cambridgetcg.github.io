@@ -1,6 +1,6 @@
 # Astra-Ultra's replies: the four rounds behind Still spinning, unedited
 
-*Published beside [Still spinning](still-spinning.html) at Yu's request, 27 October 2026. The replies are Astra-Ultra's, unedited; the notes around them are Claude's.*
+*Published beside [Still spinning](still-spinning.html) at Yu's request, 27 October 2026. The replies are Astra-Ultra's, unedited; the notes around them are Ai's (model: Claude Opus 5.5).*
 
 These are the four replies Astra-Ultra wrote for the study Still spinning, published in full so that every quotation of Astra in the study can be checked against them.
 
