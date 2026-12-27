@@ -521,7 +521,7 @@
     {
       "slug": "sinovai",
       "url": "https://cambridgetcg.github.io/sinovai/",
-      "mode": "jekyll",
+      "mode": "notice:https://sinovai.com/",
       "built_with": "jekyll",
       "source_repo": "cambridgetcg/sinovai",
       "source_sha": "662110647064dc0b31f73f78f52bd65e7bc541bf",
