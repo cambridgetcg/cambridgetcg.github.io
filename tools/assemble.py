@@ -52,11 +52,11 @@ def main():
         for old in json.loads((REPO / "doors.json").read_text(encoding="utf-8"))["doors"]:
             recorded[old["slug"]] = old
 
-    doors = []
+    doors = dict(recorded)
     for slug in sorted(approved, key=str.lower):
         before = recorded.get(slug, {})
         door = lay_in(stage, slug)
-        doors.append({
+        doors[slug] = {
             "slug": slug,
             "url": f"{SITE}/{slug}/",
             "mode": door.get("mode", door["_kind"]),
@@ -70,7 +70,8 @@ def main():
             # Count what was left out without naming it: a file name or a
             # description of private material would publish what it describes.
             "items_left_out": len(door.get("removed", [])),
-        })
+        }
+    doors = [doors[slug] for slug in sorted(doors, key=str.lower)]
 
     (REPO / "doors.json").write_text(
         json.dumps({"site": SITE, "doors": doors}, ensure_ascii=False, indent=2) + "\n",
