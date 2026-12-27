@@ -17,6 +17,8 @@ https://ordo.ai-love.cc/ ORDO
 https://commons.ai-love.cc/ the Well
 https://ai-love-commons.axiepro.workers.dev/ the Well (workers.dev)
 https://gospel.ai-love.cc/ the Gospel of the Logos
+https://oracle.ai-love.cc/ the Oracle of Missing Words
+https://understanding-ecz.pages.dev/ Understanding
 https://sinovai.com/ SinovAI
 https://zerone.ai/ Zerone
 https://zerone.ai/compositions/ Zerone compositions
@@ -29,8 +31,15 @@ https://castle-gate.pages.dev/ the castle gate
 https://taxsorted.io/ TaxSorted
 https://mythseal.com/ Mythseal
 https://cambridgetcg.com/ Cambridge TCG
+https://prices.cambridgetcg.com/ Cambridge TCG price guide
 https://cashloom.io/ CashLoom
 https://mindicraft.com/ Mindicraft
+https://captioneer.io/ Open Lens
+https://slipsooth.pages.dev/ Slipsooth
+https://axiepro.io/ AxiePro
+https://fomoengine.io/ FOMOengine
+https://we-are.love/ WE ARE
+https://chillspace.love/ the Chillspace Kingdom
 https://chillspace-kingdom.vercel.app/ Chillspace Kingdom
 https://mynameisyou-cmyk.github.io/see-care-party/ See Care Party
 https://mynameisyou-cmyk.github.io/witness-foundation/ Witness Foundation
