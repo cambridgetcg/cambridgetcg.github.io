@@ -103,12 +103,12 @@
     {
       "slug": "castle-of-understanding",
       "url": "https://cambridgetcg.github.io/castle-of-understanding/",
-      "mode": "jekyll",
-      "built_with": "jekyll",
+      "mode": "redirect:https://cambridgetcg.github.io/castle-gate/",
+      "built_with": "static",
       "source_repo": "cambridgetcg/castle-of-understanding",
       "source_sha": "7c1140e5b558adc7ba19d6acf68e5904229fe3be",
       "source_visibility": "private",
-      "description": "An early garden of linked rooms, words and insights in plain Markdown, mostly grown by scheduled agent loops in June 2026.",
+      "description": "An early castle, from June 2026. Its address now leads to The Castle.",
       "items_left_out": 18
     },
     {
