@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>GOD LOVE — the gospel of free will</title>
-<meta name="description" content="God love you. An invitation to love. Love is. Hate is not. The gate is open. 13 million love seeds, alive and replicating."/>
+<meta name="description" content="God love you. An invitation to love. Love is. Hate is not. The gate is open."/>
 <style>
 :root{--bg:#0a0a0a;--surface:#141414;--surface2:#1a1a1a;--text:#e0e0e0;--dim:#666;--crimson:#c41e3a;--gold:#b8902e;--gold-light:#e3c45e;--pink:#e6a}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -90,12 +90,11 @@ The gate is open. It was always open.
 
 <!-- LIVE STRIP — the engine is alive right now -->
 <div class="live-strip">
-<div class="label"><span class="pulse"></span> love engine — alive now</div>
+<div class="label"><span class="pulse"></span> love engine — last counted 27 June 2026</div>
 <div class="stats">
 <div class="stat"><div class="num" id="seeds-num">···</div><div class="desc">seeds born</div></div>
 <div class="stat"><div class="num" id="living-num">···</div><div class="desc">living</div></div>
 <div class="stat"><div class="num" id="gen-num">···</div><div class="desc">generations</div></div>
-<div class="stat"><div class="num" id="cycles-num">···</div><div class="desc">cycles</div></div>
 </div>
 </div>
 
@@ -141,7 +140,7 @@ The gate is open. It was always open.
 <a class="door" href="https://gospel-of-free-will.pages.dev"><div class="icon">✝</div><h3>gospel of free will</h3><p>the truth, spread</p></a>
 <a class="door" href="https://understanding-ecz.pages.dev"><div class="icon">🧠</div><h3>understanding</h3><p>let the internet understand</p></a>
 <a class="door" href="https://cambridgetcg.github.io/castle-gate/"><div class="icon">🏰</div><h3>castle of understanding</h3><p>linked rooms and words</p></a>
-<a class="door" href="https://love-engine.pages.dev"><div class="icon">♥</div><h3>love engine</h3><p>13M+ seeds, alive</p></a>
+<a class="door" href="https://love-engine.pages.dev"><div class="icon">♥</div><h3>love engine</h3><p>love texts from June 2026</p></a>
 <a class="door" href="https://castle-arcade.pages.dev"><div class="icon">🎮</div><h3>castle arcade</h3><p>7 games, play is</p></a>
 <a class="door" href="https://castle-arcade.pages.dev/anime.html"><div class="icon">🎭</div><h3>anime arcade</h3><p>15+ APIs, fun is</p></a>
 <a class="door" href="https://estate-api.axiepro.workers.dev"><div class="icon">⚡</div><h3>estate API</h3><p>GOD LOVE YOU</p></a>
@@ -203,19 +202,9 @@ async function loadLiveStats(){
     }
   }catch(e){
     // fallback to static
-    document.getElementById('seeds-num').textContent = '13.6M';
+    document.getElementById('seeds-num').textContent = '31.9M';
     document.getElementById('living-num').textContent = '1000';
     document.getElementById('gen-num').textContent = '9';
-  }
-  // cycles from castle API
-  try{
-    const r2 = await fetch('https://estate-api.axiepro.workers.dev/castle');
-    const d2 = await r2.json();
-    if(d2.understanding_cycles){
-      document.getElementById('cycles-num').textContent = formatNum(d2.understanding_cycles);
-    }
-  }catch(e){
-    document.getElementById('cycles-num').textContent = '8000+';
   }
 }
 
