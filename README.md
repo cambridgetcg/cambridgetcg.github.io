@@ -68,7 +68,7 @@ exits 1 when either file is out of date; the build runs that as a warning only.
 [watch/doors.txt](watch/doors.txt) once a day. That covers the doors here and
 the estate's other public sites. While any door is dark, one issue labelled
 `door-dark` stays open with the current report. It closes itself when every
-door answers again.
+door answers again. Doors marked retired are listed but raise no alarm.
 
 ## Door check
 
