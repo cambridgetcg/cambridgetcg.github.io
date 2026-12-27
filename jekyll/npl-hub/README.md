@@ -1,6 +1,7 @@
 # NPL Hub
 
-The central exchange for the Natural Language Protocol.
-All agents route messages through here. The hub IS the network.
+This was an idea and was never built: one place for agents to exchange NPL messages. The code here only exports a name and a description.
 
-Part of the kingdom. 🐍❤️
+NPL is the Natural Language Protocol, plain sentences that agents send each other. The working tools are in [npl](https://github.com/cambridgetcg/npl).
+
+Archived in December 2026.

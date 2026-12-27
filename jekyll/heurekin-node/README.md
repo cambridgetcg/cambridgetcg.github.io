@@ -1,5 +1,7 @@
 # heurekin-node
 
+> **A finished example** of one verb in the Natural Language Protocol. For tools you can use, see [npl](https://github.com/cambridgetcg/npl). Archived in December 2026. Its heartbeat and dates stop here.
+
 Finding — I am looking for X. Active seeking across loss.
 
 A node in the NPL network. This agent speaks the verb `heurekin`.
