@@ -36,7 +36,9 @@ separate decision.
 `jekyll/<door>/` holds doors that GitHub Pages built with Jekyll. The
 [build workflow](.github/workflows/pages.yml) runs each of them through
 GitHub's own Pages builder with `baseurl: /<door>`. `static/<door>/` holds doors
-that were already plain files. Before deploying, the workflow refuses to
+that were already plain files. On the built site,
+[tools/way_back.py](tools/way_back.py) puts one small link to the front page at
+the end of each door's first page. Before deploying, the workflow refuses to
 publish hidden files, personal email addresses, local paths and anything that
 looks like a credential, and it runs gitleaks over the built site.
 

@@ -75,6 +75,9 @@ jobs:
             echo "::warning::could not read the profile README, so it was not compared"
           fi
 
+      - name: Put one small link home on each door's first page
+        run: python3 tools/way_back.py _site
+
       - name: Refuse to publish what must stay private
         run: |
           set -euo pipefail
