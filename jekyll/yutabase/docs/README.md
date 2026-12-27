@@ -50,7 +50,6 @@ not candidate requirements.
 - [`SELF-SUSTAINS.md`](SELF-SUSTAINS.md)
 - [`../SELFHOST.md`](../SELFHOST.md) — archived, unsafe as a current runbook
 - [`../HEARTBEAT.md`](../HEARTBEAT.md) — historical snapshot, not health
-- [`../LINKS.md`](../LINKS.md) — unverified time-sensitive link snapshot
 - [`../play/`](../play/) — experiments; some scripts have network or
   publication side effects and are not candidate tools
 
