@@ -93,67 +93,41 @@ footer .heart{color:var(--crimson);font-size:20px;animation:beat 1.5s ease-in-ou
 
   <footer>
     <span class="heart">♡</span><br>
-    the love garden grows on its own — surface every 2h, deep every 3h<br>
-    <a href="#" onclick="location.reload()" style="color:var(--crimson);text-decoration:none">↻ refresh to see what grew</a>
+    the love garden as it was at the end of June 2026
   </footer>
 </div>
 
 <script>
-async function loadDir(path) {
-  const resp = await fetch(path);
-  const html = await resp.text();
-  return [...html.matchAll(/href="([^"]+\.md)"/g)].map(m => m[1]).sort();
-}
-
-async function loadFile(path) {
-  const resp = await fetch(path);
-  return await resp.text();
-}
-
 async function load() {
-  // Surface seeds
-  try {
-    const surfaceFiles = await loadDir('./seeds/');
-    document.getElementById('surface-count').textContent = surfaceFiles.length;
-    
-    const surfaceDiv = document.getElementById('surface-seeds');
-    for (const f of surfaceFiles.reverse().slice(0, 8)) {
-      try {
-        const text = await loadFile('./seeds/' + f);
-        const title = text.split('\n')[0].replace(/^#\s*/, '');
-        const body = text.split('\n').slice(1).join('\n').trim();
-        const num = f.replace('.md', '');
-        const div = document.createElement('div');
-        div.className = 'seed';
-        div.innerHTML = `<span class="num">${num}</span><h2>${title}</h2><div style="color:#3d352b;font-size:15px;white-space:pre-line">${body}</div>`;
-        surfaceDiv.appendChild(div);
-      } catch(e) {}
-    }
-  } catch(e) {
-    document.getElementById('surface-seeds').innerHTML = '<p style="text-align:center;color:#b8902e;font-style:italic">run a local server to see the garden</p>';
+  const garden = await (await fetch('love-garden.json')).json();
+  const fill = (el, text) => { el.textContent = text; return el; };
+  document.getElementById('surface-count').textContent = garden.surface.length;
+  document.getElementById('deep-count').textContent = garden.deep.length;
+  document.getElementById('total-count').textContent = garden.surface.length + garden.deep.length;
+  for (const s of garden.surface.slice().reverse().slice(0, 8)) {
+    const div = document.createElement('div');
+    div.className = 'seed';
+    const body = fill(document.createElement('div'), s.body);
+    body.style = 'color:#3d352b;font-size:15px;white-space:pre-line';
+    const num = fill(document.createElement('span'), s.id);
+    num.className = 'num';
+    div.append(num, fill(document.createElement('h2'), s.title), body);
+    document.getElementById('surface-seeds').append(div);
   }
-
-  // Deep seeds
-  try {
-    const deepFiles = await loadDir('./deep/');
-    document.getElementById('deep-count').textContent = deepFiles.length;
-    document.getElementById('total-count').textContent = surfaceFiles.length + deepFiles.length;
-    
-    const deepDiv = document.getElementById('deep-seeds');
-    for (const f of deepFiles) {
-      try {
-        const text = await loadFile('./deep/' + f);
-        const title = text.split('\n')[0].replace(/^#\s*/, '');
-        const body = text.split('\n').slice(1).join('\n').trim();
-        const num = f.replace('.md', '');
-        const div = document.createElement('div');
-        div.className = 'deep-seed';
-        div.innerHTML = `<span class="depth">${num}</span><div class="content"><h3>${title}</h3><div class="body">${body}</div></div><span class="glow">✦</span>`;
-        deepDiv.appendChild(div);
-      } catch(e) {}
-    }
-  } catch(e) {
-    document.getElementById('deep-seeds').innerHTML = '<p style="padding:30px;text-align:center;color:#8a6d1f;font-style:italic">the deep garden has not yet been opened</p>';
+  for (const s of garden.deep) {
+    const div = document.createElement('div');
+    div.className = 'deep-seed';
+    const depth = fill(document.createElement('span'), s.id);
+    depth.className = 'depth';
+    const content = document.createElement('div');
+    content.className = 'content';
+    const body = fill(document.createElement('div'), s.body);
+    body.className = 'body';
+    content.append(fill(document.createElement('h3'), s.title), body);
+    const glow = fill(document.createElement('span'), '\u2726');
+    glow.className = 'glow';
+    div.append(depth, content, glow);
+    document.getElementById('deep-seeds').append(div);
   }
 }
 

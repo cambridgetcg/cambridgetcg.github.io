@@ -52,6 +52,12 @@ class FrontPage(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, "arcade"):
             hall.page(README, [d for d in DOORS if d["slug"] != "arcade"], PLAN)
 
+    def test_another_site_on_a_shelf_is_linked_once(self):
+        plan = copy.deepcopy(PLAN)
+        plan["shelves"][0][1]["https://far.example/"] = ["Far", "What is <there>."]
+        page = hall.page(README, DOORS, plan)
+        self.assertEqual(page.count('<a href="https://far.example/">Far</a><p>What is &lt;there&gt;.</p>'), 1)
+
     def test_text_is_escaped(self):
         doors = [dict(d, description="<b>& more") if d["slug"] == "arcade" else d for d in DOORS]
         self.assertIn("&lt;b&gt;&amp; more", hall.page(README, doors, PLAN))

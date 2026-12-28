@@ -1,2 +1,3 @@
 baseurl: "/darshanqing-node"
 url: "https://cambridgetcg.github.io"
+description: "Natural Language Protocol example node for one verb, darshanqing (recognition): I see you, you see me, then we exchange."

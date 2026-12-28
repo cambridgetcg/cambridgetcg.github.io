@@ -7,7 +7,7 @@
   "decided": {
     "part": "the hall's look",
     "status": "not-recorded",
-    "what": "paper #f6f1e7, ink #2b241c, lamp #b5651d, card #fbf7ef; dark #17140f, ink #ece3d3, lamp #e0a050; ui-serif and Georgia",
+    "what": "paper #f6f1e7, ink #2b241c, lamp #96500f (404.html still has the older #b5651d), card #fbf7ef; dark #17140f, ink #ece3d3, lamp #e0a050; ui-serif and Georgia",
     "record": "commit 0fb50083 ('Bring the public doors back as public copies', 2026-10-09; git author 'YOU', co-author 'The Fable of the Eternal Universe') brought the hall in index.html and 404.html; whether a person or an agent chose its look is not recorded"
   },
   "site": {
@@ -35,7 +35,7 @@
   "deploy": {
     "on_merge": "Every push to main runs .github/workflows/pages.yml: it builds the Jekyll doors with GitHub's Pages builder, copies static/ and the named root files (index.html, 404.html, doors.json, robots.txt), refuses hidden files and anything tools/guard.py flags, scans with gitleaks, and deploys GitHub Pages.",
     "after_deploy": "door-watch.yml runs tools/door_contract.py daily at 06:17 UTC; it reports PASS, FAIL or NOT CHECKED and always exits 0.",
-    "rules": "README.md: each door under jekyll/ and static/ is a public copy of a private repository's page and keeps that page's own look, so only the hall (index.html, 404.html) is dressed here. Personal pages and citizen pages wait for a separate decision."
+    "rules": "README.md: each door under jekyll/ and static/ is a public copy of a page from another repository and keeps that page's own look, so only the hall (index.html, 404.html) is dressed here. Personal pages and citizen pages wait for a separate decision."
   },
   "media": [],
   "notes": [

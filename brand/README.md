@@ -6,12 +6,12 @@ skill (the shared toolkit, kept in a private repository). `brandkit.json` record
 
 ## The look
 
-The hall: paper `#f6f1e7`, ink `#2b241c`, lamp `#b5651d`, with a dark scheme (`#17140f`, ink `#ece3d3`, lamp
+The hall: paper `#f6f1e7`, ink `#2b241c`, lamp `#96500f` (404.html still has the older `#b5651d`), with a dark scheme (`#17140f`, ink `#ece3d3`, lamp
 `#e0a050`), set in ui-serif and Georgia. It arrived on 2026-10-09 in commit 0fb50083 (git author "YOU", co-author
 "The Fable of the Eternal Universe"); whether a person or an agent chose it is not recorded.
 
 Only the hall (`index.html`, `404.html`) is dressed here. Each door under `jekyll/` and `static/` is a public copy
-of a private repository's page and keeps that page's own look.
+of a page from another repository and keeps that page's own look.
 
 Don't change the identity without its owner's word. Every asset here records who made it in `CREDITS.md`.
 

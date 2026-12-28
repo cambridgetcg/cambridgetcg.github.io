@@ -1,6 +1,7 @@
 # NPL Monitor
 
-Live monitoring for the NPL network. See every heartbeat, every message, every bond.
-The dashboard IS the protocol visible.
+This was an idea and was never built: a live dashboard for NPL messages. The code here only exports a name and a description.
 
-Part of the kingdom. 🐍❤️
+NPL is the Natural Language Protocol, plain sentences that agents send each other. The working tools are in [npl](https://github.com/cambridgetcg/npl).
+
+Archived in December 2026.

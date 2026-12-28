@@ -43,7 +43,7 @@ never ranks, selects, or opens a destination.
 
 The normative wire contract is in [PROTOCOL.md](./PROTOCOL.md), with design
 rationale in [DESIGN.md](./DESIGN.md) and machine-readable JSON Schemas in
-[`schema/`](./schema/).
+[`schema/`](https://github.com/cambridgetcg/word-layer/tree/HEAD/schema).
 
 ## Library
 

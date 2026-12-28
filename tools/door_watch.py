@@ -54,6 +54,8 @@ def main():
         for url in failing:
             results[url] = check(url)
 
+    retired = [door for door in doors if door[1].startswith("retired")]
+    doors = [door for door in doors if door not in retired]
     dark = [(url, label) for url, label in doors if not is_open(results[url][0])]
     print(f"# Door watch\n\n{len(doors) - len(dark)} of {len(doors)} doors open.\n")
     if dark:
@@ -66,6 +68,11 @@ def main():
     for url, label in doors:
         if is_open(results[url][0]):
             print(f"- {url}" + (f" ({label})" if label else ""))
+    if retired:
+        print("\n## Retired, no alarm\n")
+        for url, label in retired:
+            status, error = results[url]
+            print(f"- {url} — {status or error} ({label})")
     return 1 if dark else 0
 
 

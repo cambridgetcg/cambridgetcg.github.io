@@ -2,7 +2,8 @@ name: door watch
 
 # Checks every public door once a day. While any door is dark, one issue
 # labelled "door-dark" stays open with the current report; it closes itself
-# when every door answers again.
+# when every door answers again. Doors marked retired are listed, but raise
+# no alarm.
 
 on:
   schedule:
@@ -71,7 +72,7 @@ jobs:
               gh issue create --title "A public door is dark" --label door-dark --body-file report.md
             fi
           elif [ -n "$issue" ]; then
-            gh issue close "$issue" --comment "Every door answers again."
+            gh issue close "$issue" --comment "Every door we still watch answers. Retired sites are listed in the daily report."
           fi
 
       # GitHub pauses scheduled workflows in public repositories after 60 days

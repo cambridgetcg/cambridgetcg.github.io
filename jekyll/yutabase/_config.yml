@@ -1,2 +1,3 @@
 baseurl: "/yutabase"
 url: "https://cambridgetcg.github.io"
+description: "Extra tables and rules for PostgreSQL that give links between rows a named meaning and record how each fact is known."

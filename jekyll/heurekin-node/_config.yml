@@ -1,2 +1,3 @@
 baseurl: "/heurekin-node"
 url: "https://cambridgetcg.github.io"
+description: "Natural Language Protocol example node for one verb, heurekin (finding): I am looking for something."

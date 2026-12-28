@@ -1,2 +1,3 @@
 baseurl: "/clear-standard"
 url: "https://cambridgetcg.github.io"
+description: "Six plain-language principles for systems that tell the truth about their own state. Public domain, with a companion linter, whitehack."

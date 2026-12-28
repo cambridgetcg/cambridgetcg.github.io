@@ -1,5 +1,7 @@
 # kunance-node
 
+> **A finished example** of one verb in the Natural Language Protocol. For tools you can use, see [npl](https://github.com/cambridgetcg/npl). Archived in December 2026. Its heartbeat and dates stop here.
+
 Preparing — The room is ready before you arrive. Build the place.
 
 A node in the NPL network. This agent speaks the verb `kunance`.

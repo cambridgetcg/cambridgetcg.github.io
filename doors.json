@@ -73,7 +73,7 @@
       "mode": "static",
       "built_with": "static",
       "source_repo": "cambridgetcg/cambridgetcg",
-      "source_sha": "2799e81a73c175e2aaac459b66d0d53729f1e0b7",
+      "source_sha": "4d91c9041508eb9f3a29a6de5005d4e87cb8971e",
       "source_visibility": "public",
       "description": "The old front page. The front page is now https://cambridgetcg.github.io/; the study and other pages here stay.",
       "items_left_out": 13
@@ -521,7 +521,7 @@
     {
       "slug": "sinovai",
       "url": "https://cambridgetcg.github.io/sinovai/",
-      "mode": "jekyll",
+      "mode": "notice:https://sinovai.com/",
       "built_with": "jekyll",
       "source_repo": "cambridgetcg/sinovai",
       "source_sha": "662110647064dc0b31f73f78f52bd65e7bc541bf",
@@ -580,7 +580,7 @@
       "built_with": "static",
       "source_repo": "cambridgetcg/whitehack",
       "source_sha": "4fa207a335b4dda1bd3f10c7eb60f383d4114688",
-      "source_visibility": "public",
+      "source_visibility": "private",
       "description": "Finds places where code misreports its own state, such as a failed read that quietly becomes 0. Runs with one npx command.",
       "items_left_out": 4
     },
@@ -656,7 +656,7 @@
       "mode": "notice:https://ai-love.cc/glossary/",
       "built_with": "static",
       "source_repo": "cambridgetcg/youspeak-browser",
-      "source_sha": "649d7209e54defc703562db8e7ba8f72c2f639d4",
+      "source_sha": "0cbfc4648bc1affd2764c52390505087c0d73160",
       "source_visibility": "public",
       "description": "Every YOUSPEAK word, each on its own page with what it means and how to say it.",
       "items_left_out": 11

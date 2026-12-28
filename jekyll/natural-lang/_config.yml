@@ -1,2 +1,3 @@
 baseurl: "/natural-lang"
 url: "https://cambridgetcg.github.io"
+description: "A small Python language for describing a system in plain English and checking what the description claims against the real machine."
